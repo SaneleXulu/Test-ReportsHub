@@ -1,12 +1,12 @@
 {
   "totalPlans": 24,
-  "totalRuns": 1728,
-  "last7Runs": 114,
-  "last7Pass": 111,
+  "totalRuns": 1747,
+  "last7Runs": 133,
+  "last7Pass": 129,
   "last7PassPct": 97,
-  "failingFlows": 0,
+  "failingFlows": 1,
   "lastRun": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "result": "PASSED",
     "plan": "test-plans/eLeave/acknowledge-leave-approved-without-pay.md"
   }

@@ -1,9 +1,9 @@
 {
   "totalPlans": 15,
   "totalRuns": 154,
-  "last7Runs": 16,
+  "last7Runs": 15,
   "last7Pass": 5,
-  "last7PassPct": 31,
+  "last7PassPct": 33,
   "failingFlows": 3,
   "lastRun": {
     "date": "2026-12-09",

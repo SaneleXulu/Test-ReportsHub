@@ -1,0 +1,272 @@
+{
+  "result": {
+    "totalCount": 12761,
+    "items": [
+      {
+        "id": "f2dbb2be-2c2a-4190-920a-d09980be75c0",
+        "vehicle": {
+          "id": "470f9840-91b4-440e-b61b-53c2558bda1b",
+          "registrationNumber": "Test 123"
+        },
+        "shift": {
+          "id": "0005a5be-08ad-4c7c-b7c6-1b606ba982b0",
+          "name": "Shift",
+          "startTime": 0,
+          "endTime": 86340
+        },
+        "assignmentDay": "2026-12-02T00:00:00",
+        "dispatchArea": {
+          "id": "68cc7fe9-3720-432d-b705-c414dcfd6f0f",
+          "_displayName": "Namakwa District"
+        },
+        "dispatchBase": {
+          "id": "45bd3e0e-045c-4fee-89da-4336890c8d8f",
+          "_displayName": "Alexanderbay EMS Station "
+        },
+        "person": {
+          "id": "8efc10a2-1e5a-4bf8-be31-e9d5a19c4579",
+          "fullName": "Lorraine Bale"
+        }
+      },
+      {
+        "id": "b6f4f900-ba6b-469e-a483-e94c1591ee87",
+        "vehicle": {
+          "id": "3d5efbc9-4380-4887-9a01-0bc5f1ee033d",
+          "registrationNumber": "18AUGUST2026-FB"
+        },
+        "shift": {
+          "id": "2775553a-d1a1-4eb5-b882-970cfdf0537a",
+          "name": "Day Shift",
+          "startTime": 25200,
+          "endTime": 84600
+        },
+        "assignmentDay": "2026-11-20T00:00:00",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "person": {
+          "id": "d2742d4f-1899-4029-ac8a-dca2da90f461",
+          "fullName": "TSHIAMO MOYO TEST"
+        }
+      },
+      {
+        "id": "39e698bb-89f3-4f2b-95bc-a6013e525582",
+        "vehicle": {
+          "id": "9056eb17-9e2b-4523-b3d9-431c88d00b9d",
+          "registrationNumber": "123 NDABA NC"
+        },
+        "shift": {
+          "id": "edbd4aaf-9017-464d-b173-7e77344d2e06",
+          "name": "Nuz",
+          "startTime": 25200,
+          "endTime": 64800
+        },
+        "assignmentDay": "2026-11-19T06:32:43.063",
+        "dispatchArea": {
+          "id": "f7796275-0df8-4266-aee1-a3636be750b5",
+          "_displayName": "John Taolo Gaetsewe"
+        },
+        "dispatchBase": {
+          "id": "3f990439-355e-4536-a343-4d851c1b3111",
+          "_displayName": "Kathu EMS Station "
+        },
+        "person": {
+          "id": "0d86797c-1d76-4a47-a51c-3875c01d4f76",
+          "fullName": "Ndabezitha Ndaba"
+        }
+      },
+      {
+        "id": "4e6606cd-552c-46e2-8e37-9a5ac2cdc159",
+        "vehicle": {
+          "id": "2d02acd3-7b60-4871-b858-e6fb4e955e8c",
+          "registrationNumber": "Phiwe NC"
+        },
+        "shift": {
+          "id": "597e7473-85d1-4e0a-af51-1b5da1b01fe5",
+          "name": "Tooi ",
+          "startTime": 21600,
+          "endTime": 64800
+        },
+        "assignmentDay": "2026-11-19T06:27:45.797",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "person": {
+          "id": "06df6bcb-e097-472c-9968-8641bbed9659",
+          "fullName": "Simphiwe Simphiwe"
+        }
+      },
+      {
+        "id": "fc98a917-7cca-4103-8708-9c2d6fff2629",
+        "vehicle": {
+          "id": "2d02acd3-7b60-4871-b858-e6fb4e955e8c",
+          "registrationNumber": "Phiwe NC"
+        },
+        "shift": {
+          "id": "597e7473-85d1-4e0a-af51-1b5da1b01fe5",
+          "name": "Tooi ",
+          "startTime": 21600,
+          "endTime": 64800
+        },
+        "assignmentDay": "2026-11-18T14:19:39.08",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "person": {
+          "id": "9bc863bf-9a30-45d0-9618-54621abfaff8",
+          "fullName": "Sim Sekonyela"
+        }
+      },
+      {
+        "id": "d2d4daba-edd4-4d01-835d-94f65e0608d6",
+        "vehicle": {
+          "id": "9056eb17-9e2b-4523-b3d9-431c88d00b9d",
+          "registrationNumber": "123 NDABA NC"
+        },
+        "shift": {
+          "id": "edbd4aaf-9017-464d-b173-7e77344d2e06",
+          "name": "Nuz",
+          "startTime": 25200,
+          "endTime": 64800
+        },
+        "assignmentDay": "2026-11-01T00:00:00",
+        "dispatchArea": {
+          "id": "68cc7fe9-3720-432d-b705-c414dcfd6f0f",
+          "_displayName": "Namakwa District"
+        },
+        "dispatchBase": {
+          "id": "f31440b3-0e7e-4c6d-a2aa-40e04a91e570",
+          "_displayName": "ER24 Upington"
+        },
+        "person": {
+          "id": "0d86797c-1d76-4a47-a51c-3875c01d4f76",
+          "fullName": "Ndabezitha Ndaba"
+        }
+      },
+      {
+        "id": "3c9388a1-398d-4f5b-99c5-a03b3c3a5af7",
+        "vehicle": {
+          "id": "78014493-2dad-4e72-9344-0a029ef2d014",
+          "registrationNumber": "MaletshaP"
+        },
+        "shift": {
+          "id": "ae478b78-7c23-4e37-8c7c-2a57df478592",
+          "name": "Maletsha P1 & P2",
+          "startTime": 60,
+          "endTime": 82800
+        },
+        "assignmentDay": "2026-11-01T00:00:00",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "person": {
+          "id": "df2e8764-e5fa-40e3-a6cb-d27f3ae1e2b5",
+          "fullName": "Maletsha  P2"
+        }
+      },
+      {
+        "id": "1e02ddde-c203-4aa8-b92a-5bb469f007e4",
+        "vehicle": {
+          "id": "818c9890-5a7d-4f51-a364-07615374a505",
+          "registrationNumber": " TestingK vehicle  67"
+        },
+        "shift": {
+          "id": "2775553a-d1a1-4eb5-b882-970cfdf0537a",
+          "name": "Day Shift",
+          "startTime": 25200,
+          "endTime": 84600
+        },
+        "assignmentDay": "2026-11-01T00:00:00",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "24c99993-3851-4c14-9111-486d36e29e4c",
+          "_displayName": "Kuruman "
+        },
+        "person": {
+          "id": "8a75e3d3-d6a5-4caa-b6cc-eb949d5a80dc",
+          "fullName": "AlchedenRes Visagie"
+        }
+      },
+      {
+        "id": "58bcaa6e-2ec2-4de1-977c-7cba885aa1c0",
+        "vehicle": {
+          "id": "2d02acd3-7b60-4871-b858-e6fb4e955e8c",
+          "registrationNumber": "Phiwe NC"
+        },
+        "shift": {
+          "id": "597e7473-85d1-4e0a-af51-1b5da1b01fe5",
+          "name": "Tooi ",
+          "startTime": 21600,
+          "endTime": 64800
+        },
+        "assignmentDay": "2026-11-01T00:00:00",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "person": {
+          "id": "06df6bcb-e097-472c-9968-8641bbed9659",
+          "fullName": "Simphiwe Simphiwe"
+        }
+      },
+      {
+        "id": "be0a2a25-e168-4db7-9869-319ddba29308",
+        "vehicle": {
+          "id": "ef8120d4-7383-4e0c-970a-7ec86d64d5b0",
+          "registrationNumber": "FIFI NW"
+        },
+        "shift": {
+          "id": "ad5ea15b-c04d-41a6-b1f8-f58c2acc9cc6",
+          "name": "Bafshoe",
+          "startTime": 25200,
+          "endTime": 68400
+        },
+        "assignmentDay": "2026-11-01T00:00:00",
+        "dispatchArea": {
+          "id": "68cc7fe9-3720-432d-b705-c414dcfd6f0f",
+          "_displayName": "Namakwa District"
+        },
+        "dispatchBase": {
+          "id": "b3902003-4a80-44b1-a8dd-d66f8469687c",
+          "_displayName": "Brandvlei EMS Station "
+        },
+        "person": {
+          "id": "3b2090af-bc49-4c9b-bcd6-b48ff6b92446",
+          "fullName": "Tshepi Bafshoe"
+        }
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

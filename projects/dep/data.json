@@ -22,7 +22,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 6,
-    "totalRuns": 167,
+    "totalRuns": 169,
     "last7Runs": 14,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -2571,9 +2571,9 @@
       },
       {
         "iso": "2026-12-11",
-        "runs": 0,
+        "runs": 2,
         "passed": 0,
-        "failed": 0,
+        "failed": 2,
         "partial": 0
       },
       {
@@ -2710,14 +2710,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "result": "FAILED",
-            "duration": "123.8s",
+            "duration": "139s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-10/create-customer.md"
+            "reportHref": "test-reports/2026-12-11/create-customer.md"
           },
-          "runCount": 80,
+          "runCount": 81,
           "history": [
+            {
+              "date": "2026-12-11",
+              "result": "FAILED",
+              "duration": "139s",
+              "variant": null
+            },
             {
               "date": "2026-12-10",
               "result": "FAILED",
@@ -2783,12 +2789,6 @@
               "result": "FAILED",
               "duration": "138s",
               "variant": null
-            },
-            {
-              "date": "2026-11-29",
-              "result": "FAILED",
-              "duration": "139.4s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2810,14 +2810,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "result": "FAILED",
-            "duration": "3.3s",
+            "duration": "2.1s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-10/create-service-request-v2.md"
+            "reportHref": "test-reports/2026-12-11/create-service-request-v2.md"
           },
-          "runCount": 85,
+          "runCount": 86,
           "history": [
+            {
+              "date": "2026-12-11",
+              "result": "FAILED",
+              "duration": "2.1s",
+              "variant": null
+            },
             {
               "date": "2026-12-10",
               "result": "FAILED",
@@ -2883,12 +2889,6 @@
               "result": "FAILED",
               "duration": "2.4s",
               "variant": null
-            },
-            {
-              "date": "2026-11-29",
-              "result": "FAILED",
-              "duration": "2.3s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2920,6 +2920,29 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-11",
+      "runs": [
+        {
+          "plan": "test-plans/customers/create-customer.md",
+          "planDisplay": "customers/create-customer.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "139s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-11/create-customer.md"
+        },
+        {
+          "plan": "test-plans/service-requests/create-service-request-v2.md",
+          "planDisplay": "service-requests/create-service-request-v2.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "2.1s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-11/create-service-request-v2.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "runs": [
@@ -4859,5 +4882,5 @@
       ]
     }
   ],
-  "generated": "2026-12-10T14:40:35.682Z"
+  "generated": "2026-12-11T15:21:37.517Z"
 }

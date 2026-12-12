@@ -1,0 +1,162 @@
+<testsuites id="" name="" tests="24" failures="2" skipped="0" errors="0" time="481.94010499999996">
+<testsuite name="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" timestamp="2026-12-12T15:18:49.128Z" hostname="" tests="24" failures="2" skipped="0" time="478.51" errors="0">
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › TC-00: Log in to NC Dispatch" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="12.41">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Incident Type › Add Incident Type" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.696">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Incident Type › Edit Incident Type" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.629">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Vehicle Type › Add Vehicle Type" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.61">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Vehicle Type › Edit Vehicle Type" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.644">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Device › Add Device" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.436">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Device › Edit Device" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.648">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Vehicle › Add Vehicle" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.644">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Vehicle › Edit Vehicle" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.695">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Agent › Add Agent" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="24.831">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Agent › Edit Agent" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.569">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Resource › Add Resource" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="18.034">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Resource › Edit Resource" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="19.082">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Station › Add Station" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.664">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Station › Edit Station" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.428">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Crew › Add Crew" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.763">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Shift › Add Shift" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.871">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Shift › Edit Shift" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.447">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Shift Assignment › Add Shift Assignment" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="43.236">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:137:7 › Administrative Functions — Create/Edit verification (2026-06-17 session) › Shift Assignment › Add Shift Assignment 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('cell', { name: 'Auto Test Shift' }).first()
+    Expected: visible
+    Timeout: 25000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('cell', { name: 'Auto Test Shift' }).first() with timeout 25000ms
+      - waiting for getByRole('cell', { name: 'Auto Test Shift' }).first()
+
+
+      51 |
+      52 | async function expectRow(page: Page, cellText: string) {
+    > 53 |   await expect(page.getByRole('cell', { name: cellText }).first()).toBeVisible({ timeout: 25000 });
+         |                                                                    ^
+      54 | }
+      55 |
+      56 | // Open an AntD select (click the selector, not the readonly input that intercepts) and pick an option
+        at expectRow (/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:53:68)
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:150:15
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Shift Assignment › Edit Shift Assignment" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="43.113">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:154:9 › Administrative Functions — Create/Edit verification (2026-06-17 session) › Shift Assignment › Edit Shift Assignment 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('cell', { name: 'Auto Test Shift' }).first()
+    Expected: visible
+    Timeout: 25000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('cell', { name: 'Auto Test Shift' }).first() with timeout 25000ms
+      - waiting for getByRole('cell', { name: 'Auto Test Shift' }).first()
+
+
+      51 |
+      52 | async function expectRow(page: Page, cellText: string) {
+    > 53 |   await expect(page.getByRole('cell', { name: cellText }).first()).toBeVisible({ timeout: 25000 });
+         |                                                                    ^
+      54 | }
+      55 |
+      56 | // Open an AntD select (click the selector, not the readonly input that intercepts) and pick an option
+        at expectRow (/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:53:68)
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:160:17
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Site Type › Add Site Type" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.401">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Site Type › Edit Site Type" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="18.126">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Point of Interest › Add Point of Interest" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.765">
+</testcase>
+<testcase name="Administrative Functions — Create/Edit verification (2026-06-17 session) › Point of Interest › Edit Point of Interest" classname="projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts" time="17.768">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,1199 @@
+{
+  "config": {
+    "argv": [
+      "/opt/hostedtoolcache/node/20.20.2/x64/bin/node",
+      "/home/runner/work/Test-ReportsHub/Test-ReportsHub/node_modules/.bin/playwright",
+      "test",
+      "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+      "--config=playwright.config.ci.ts"
+    ],
+    "configFile": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/playwright.config.ci.ts",
+    "rootDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/SaneleXulu/Test-ReportsHub/commit/046725ec15bd04f1ccd5fd7b20133edb98d1369b",
+        "commitHash": "046725ec15bd04f1ccd5fd7b20133edb98d1369b",
+        "buildHref": "https://github.com/SaneleXulu/Test-ReportsHub/actions/runs/48979688596"
+      },
+      "gitCommit": {
+        "shortHash": "046725e",
+        "hash": "046725ec15bd04f1ccd5fd7b20133edb98d1369b",
+        "subject": "ci: nightly run 2026-12-11",
+        "body": "ci: nightly run 2026-12-11\n",
+        "author": {
+          "name": "Boxfusion CI",
+          "email": "ci@boxfusion",
+          "time": 1797002498000
+        },
+        "committer": {
+          "name": "Boxfusion CI",
+          "email": "ci@boxfusion",
+          "time": 1797002498000
+        },
+        "branch": "main"
+      },
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SaneleXulu/Test-ReportsHub/commit/046725ec15bd04f1ccd5fd7b20133edb98d1369b",
+            "commitHash": "046725ec15bd04f1ccd5fd7b20133edb98d1369b",
+            "buildHref": "https://github.com/SaneleXulu/Test-ReportsHub/actions/runs/48979688596"
+          },
+          "gitCommit": {
+            "shortHash": "046725e",
+            "hash": "046725ec15bd04f1ccd5fd7b20133edb98d1369b",
+            "subject": "ci: nightly run 2026-12-11",
+            "body": "ci: nightly run 2026-12-11\n",
+            "author": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1797002498000
+            },
+            "committer": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1797002498000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SaneleXulu/Test-ReportsHub/commit/046725ec15bd04f1ccd5fd7b20133edb98d1369b",
+            "commitHash": "046725ec15bd04f1ccd5fd7b20133edb98d1369b",
+            "buildHref": "https://github.com/SaneleXulu/Test-ReportsHub/actions/runs/48979688596"
+          },
+          "gitCommit": {
+            "shortHash": "046725e",
+            "hash": "046725ec15bd04f1ccd5fd7b20133edb98d1369b",
+            "subject": "ci: nightly run 2026-12-11",
+            "body": "ci: nightly run 2026-12-11\n",
+            "author": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1797002498000
+            },
+            "committer": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1797002498000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+        "snapshotDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "ci-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "ci-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+      "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Administrative Functions — Create/Edit verification (2026-06-17 session)",
+          "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+          "line": 127,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-00: Log in to NC Dispatch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12410,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-12T15:18:49.636Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7e629ed51363ee64224-f511d08890da6e9723cc",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 129,
+              "column": 3
+            }
+          ],
+          "suites": [
+            {
+              "title": "Incident Type",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Incident Type",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17696,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:19:02.134Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-1e9b46c7cec7b16ce786",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Incident Type",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17629,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:19:19.837Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-80f616e0f24ba29e6dff",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Vehicle Type",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Vehicle Type",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17610,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:19:37.470Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-db567749b74a8d8d5809",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Vehicle Type",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17644,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:19:55.085Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-61ed18e79401abe20fde",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Device",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Device",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17436,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:20:12.734Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-6f923dc6700f4bd53560",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Device",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17648,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:20:30.175Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-ce1a69d216f6f30622f2",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Vehicle",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Vehicle",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17644,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:20:47.827Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-42bd4d260e4038f74851",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Vehicle",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17695,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:21:05.478Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-d30b424c8050a6669427",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Agent",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Agent",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 24831,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:21:23.178Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-2b6298b3ea3531b0a81f",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Agent",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17569,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:21:48.015Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-ba244264463916d1adbe",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Resource",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Resource",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 18034,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:22:05.590Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-4dd8c212c313bdb3cde9",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Resource",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 19082,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:22:23.629Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-7d75df6164a9d55c4d6e",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Station",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Station",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17664,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:22:42.718Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-142be303d4adae5d75f4",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Station",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17428,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:23:00.388Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-65b61fce49de627f18e6",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Crew",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Crew",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17763,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:23:17.820Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-8b77c716646eb7881e94",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                }
+              ]
+            },
+            {
+              "title": "Shift",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Shift",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17871,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:23:35.589Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-6d2dffbbc71ce9463ffb",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Shift",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17447,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:23:53.464Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-43ba08790c12dfd1cdfb",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Shift Assignment",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Shift Assignment",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 43236,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('cell', { name: 'Auto Test Shift' }).first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('cell', { name: 'Auto Test Shift' }).first() with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('cell', { name: 'Auto Test Shift' }).first()\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('cell', { name: 'Auto Test Shift' }).first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('cell', { name: 'Auto Test Shift' }).first() with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('cell', { name: 'Auto Test Shift' }).first()\u001b[22m\n\n    at expectRow (/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:53:68)\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:150:15",
+                            "location": {
+                              "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                              "column": 68,
+                              "line": 53
+                            },
+                            "snippet": "  51 |\n  52 | async function expectRow(page: Page, cellText: string) {\n> 53 |   await expect(page.getByRole('cell', { name: cellText }).first()).toBeVisible({ timeout: 25000 });\n     |                                                                    ^\n  54 | }\n  55 |\n  56 | // Open an AntD select (click the selector, not the readonly input that intercepts) and pick an option"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                                "column": 68,
+                                "line": 53
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('cell', { name: 'Auto Test Shift' }).first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('cell', { name: 'Auto Test Shift' }).first() with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('cell', { name: 'Auto Test Shift' }).first()\u001b[22m\n\n\n  51 |\n  52 | async function expectRow(page: Page, cellText: string) {\n> 53 |   await expect(page.getByRole('cell', { name: cellText }).first()).toBeVisible({ timeout: 25000 });\n     |                                                                    ^\n  54 | }\n  55 |\n  56 | // Open an AntD select (click the selector, not the readonly input that intercepts) and pick an option\n    at expectRow (/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:53:68)\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:150:15"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:24:10.915Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-dispatch-test-pla-0c46a-gnment-Add-Shift-Assignment/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                            "column": 68,
+                            "line": 53
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-aa627a434d46f62f6e2d",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Shift Assignment",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 43113,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('cell', { name: 'Auto Test Shift' }).first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('cell', { name: 'Auto Test Shift' }).first() with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('cell', { name: 'Auto Test Shift' }).first()\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('cell', { name: 'Auto Test Shift' }).first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('cell', { name: 'Auto Test Shift' }).first() with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('cell', { name: 'Auto Test Shift' }).first()\u001b[22m\n\n    at expectRow (/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:53:68)\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:160:17",
+                            "location": {
+                              "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                              "column": 68,
+                              "line": 53
+                            },
+                            "snippet": "  51 |\n  52 | async function expectRow(page: Page, cellText: string) {\n> 53 |   await expect(page.getByRole('cell', { name: cellText }).first()).toBeVisible({ timeout: 25000 });\n     |                                                                    ^\n  54 | }\n  55 |\n  56 | // Open an AntD select (click the selector, not the readonly input that intercepts) and pick an option"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                                "column": 68,
+                                "line": 53
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('cell', { name: 'Auto Test Shift' }).first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('cell', { name: 'Auto Test Shift' }).first() with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('cell', { name: 'Auto Test Shift' }).first()\u001b[22m\n\n\n  51 |\n  52 | async function expectRow(page: Page, cellText: string) {\n> 53 |   await expect(page.getByRole('cell', { name: cellText }).first()).toBeVisible({ timeout: 25000 });\n     |                                                                    ^\n  54 | }\n  55 |\n  56 | // Open an AntD select (click the selector, not the readonly input that intercepts) and pick an option\n    at expectRow (/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:53:68)\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts:160:17"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:24:55.221Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-dispatch-test-pla-7ff35-nment-Edit-Shift-Assignment/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                            "column": 68,
+                            "line": 53
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-73523321516a736fa404",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Site Type",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Site Type",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17401,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:25:39.487Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-06dc713d4871e47e5586",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Site Type",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 18126,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:25:56.979Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-2d016647585964bc5b02",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Point of Interest",
+              "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+              "line": 135,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Add Point of Interest",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17765,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:26:15.109Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-3cf8563a08f22a78e0b5",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 137,
+                  "column": 7
+                },
+                {
+                  "title": "Edit Point of Interest",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "",
+                      "projectName": "",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 17768,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-12T15:26:32.881Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b7e629ed51363ee64224-f66bc9da9caf0eb4d1a8",
+                  "file": "projects/dispatch/test-plans/administrative-functions/admin-functions-crud.spec.ts",
+                  "line": 154,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-12T15:18:48.774Z",
+    "duration": 481940.105,
+    "expected": 22,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

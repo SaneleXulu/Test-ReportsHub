@@ -16,7 +16,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 3,
-    "totalRuns": 98,
+    "totalRuns": 99,
     "last7Runs": 7,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -27,57 +27,8 @@
   },
   "heatmap": {
     "weeks": 52,
-    "startDate": "2025-12-14",
+    "startDate": "2025-12-21",
     "days": [
-      {
-        "iso": "2025-12-14",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-15",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-16",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-17",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-18",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-19",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-20",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
       {
         "iso": "2025-12-21",
         "runs": 0,
@@ -2576,6 +2527,55 @@
         "passed": 0,
         "failed": 1,
         "partial": 0
+      },
+      {
+        "iso": "2026-12-13",
+        "runs": 1,
+        "passed": 0,
+        "failed": 1,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-14",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-15",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-16",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-17",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-18",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-19",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
       }
     ]
   },
@@ -2595,14 +2595,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "result": "FAILED",
-            "duration": "901.7s",
+            "duration": "752.8s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-12/register-and-upload-invoice.md"
+            "reportHref": "test-reports/2026-12-13/register-and-upload-invoice.md"
           },
-          "runCount": 98,
+          "runCount": 99,
           "history": [
+            {
+              "date": "2026-12-13",
+              "result": "FAILED",
+              "duration": "752.8s",
+              "variant": null
+            },
             {
               "date": "2026-12-12",
               "result": "FAILED",
@@ -2668,12 +2674,6 @@
               "result": "FAILED",
               "duration": "920.3s",
               "variant": null
-            },
-            {
-              "date": "2026-12-01",
-              "result": "FAILED",
-              "duration": "939.2s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2728,6 +2728,20 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-13",
+      "runs": [
+        {
+          "plan": "test-plans/BAS/register-and-upload-invoice.md",
+          "planDisplay": "BAS/register-and-upload-invoice.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "752.8s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-13/register-and-upload-invoice.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "runs": [
@@ -4101,5 +4115,5 @@
       ]
     }
   ],
-  "generated": "2026-12-12T15:26:51.430Z"
+  "generated": "2026-12-13T13:22:15.018Z"
 }

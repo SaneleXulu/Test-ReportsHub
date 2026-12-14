@@ -1,0 +1,1480 @@
+{
+  "config": {
+    "argv": [
+      "/opt/hostedtoolcache/node/20.20.2/x64/bin/node",
+      "/home/runner/work/Test-ReportsHub/Test-ReportsHub/node_modules/.bin/playwright",
+      "test",
+      "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+      "--config=playwright.config.ci.ts"
+    ],
+    "configFile": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/playwright.config.ci.ts",
+    "rootDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/SaneleXulu/Test-ReportsHub/commit/5de237a9c845a0b7cd030c610adfe960a77aad8e",
+        "commitHash": "5de237a9c845a0b7cd030c610adfe960a77aad8e",
+        "buildHref": "https://github.com/SaneleXulu/Test-ReportsHub/actions/runs/49282256311"
+      },
+      "gitCommit": {
+        "shortHash": "5de237a",
+        "hash": "5de237a9c845a0b7cd030c610adfe960a77aad8e",
+        "subject": "ci: nightly run 2026-12-13",
+        "body": "ci: nightly run 2026-12-13\n",
+        "author": {
+          "name": "Boxfusion CI",
+          "email": "ci@boxfusion",
+          "time": 1797168136000
+        },
+        "committer": {
+          "name": "Boxfusion CI",
+          "email": "ci@boxfusion",
+          "time": 1797168136000
+        },
+        "branch": "main"
+      },
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SaneleXulu/Test-ReportsHub/commit/5de237a9c845a0b7cd030c610adfe960a77aad8e",
+            "commitHash": "5de237a9c845a0b7cd030c610adfe960a77aad8e",
+            "buildHref": "https://github.com/SaneleXulu/Test-ReportsHub/actions/runs/49282256311"
+          },
+          "gitCommit": {
+            "shortHash": "5de237a",
+            "hash": "5de237a9c845a0b7cd030c610adfe960a77aad8e",
+            "subject": "ci: nightly run 2026-12-13",
+            "body": "ci: nightly run 2026-12-13\n",
+            "author": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1797168136000
+            },
+            "committer": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1797168136000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SaneleXulu/Test-ReportsHub/commit/5de237a9c845a0b7cd030c610adfe960a77aad8e",
+            "commitHash": "5de237a9c845a0b7cd030c610adfe960a77aad8e",
+            "buildHref": "https://github.com/SaneleXulu/Test-ReportsHub/actions/runs/49282256311"
+          },
+          "gitCommit": {
+            "shortHash": "5de237a",
+            "hash": "5de237a9c845a0b7cd030c610adfe960a77aad8e",
+            "subject": "ci: nightly run 2026-12-13",
+            "body": "ci: nightly run 2026-12-13\n",
+            "author": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1797168136000
+            },
+            "committer": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1797168136000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+        "snapshotDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "ci-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "ci-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+      "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "BID-SCM — BID: Supply Chain Management",
+          "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+          "line": 813,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-01: Draft Tender",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 183976,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 180000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 180000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 180000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 14,
+                            "line": 170
+                          },
+                          "message": "Error: locator.click: Test timeout of 180000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.ant-picker-dropdown:not(.ant-picker-dropdown-hidden)').last().locator('td[title=\"2026-12-17\"]')\u001b[22m\n\n\n  168 |     await dropdown.locator('.ant-picker-header-next-btn').first().click();\n  169 |   }\n> 170 |   await cell.click();\n      |              ^\n  171 |   await dropdown.locator('.ant-picker-time-panel-column').first()\n  172 |     .locator('.ant-picker-time-panel-cell-inner')\n  173 |     .filter({ hasText: new RegExp(`^${hour}$`) }).first().click();\n    at pickAntDateTime (/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:170:14)\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:898:5"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "[CHAIN] TC-01 created tender RUN_REF=REF2026-1157 (name: )\n"
+                        },
+                        {
+                          "text": "[CHAIN] TC-01 tender name: TC-01 Automated Draft Tender run-mxnbuujz - 90/10 Compulsory Hybrid (REF REF2026-1157)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:47:44.334Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-19b528eb997b1e45cc11",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 816,
+              "column": 3
+            },
+            {
+              "title": "TC-02: Review and Approve",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 49077,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:981:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 981
+                        },
+                        "snippet": "  979 |       .filter({ hasText: 'Review and Approve' })\n  980 |       .first();\n> 981 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n      |                             ^\n  982 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  983 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  984 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 981
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first()\u001b[22m\n\n\n  979 |       .filter({ hasText: 'Review and Approve' })\n  980 |       .first();\n> 981 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n      |                             ^\n  982 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  983 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  984 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:981:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:50:49.940Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 981
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-fcd40c357c8f260d0295",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 965,
+              "column": 3
+            },
+            {
+              "title": "TC-03: Publish Tender",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 66149,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1030:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1030
+                        },
+                        "snippet": "  1028 |       .filter({ hasText: 'Publish Tender' })\n  1029 |       .first();\n> 1030 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1031 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1032 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1033 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1030
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first()\u001b[22m\n\n\n  1028 |       .filter({ hasText: 'Publish Tender' })\n  1029 |       .first();\n> 1030 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1031 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1032 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1033 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1030:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:51:39.947Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1030
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-640af717995f802b8d94",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1015,
+              "column": 3
+            },
+            {
+              "title": "TC-04: Consolidate Supplier Responses",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 48726,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1088:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1088
+                        },
+                        "snippet": "  1086 |       .filter({ hasText: 'Consolidate Responses' })\n  1087 |       .first();\n> 1088 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1089 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1090 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1091 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1088
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first()\u001b[22m\n\n\n  1086 |       .filter({ hasText: 'Consolidate Responses' })\n  1087 |       .first();\n> 1088 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1089 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1090 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1091 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1088:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:52:47.055Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1088
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-8b8aa7957f716c7832c4",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1073,
+              "column": 3
+            },
+            {
+              "title": "TC-05: Review Compliance",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 48068,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1158:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1158
+                        },
+                        "snippet": "  1156 |       .filter({ hasText: 'Verify Compliance' })\n  1157 |       .first();\n> 1158 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1159 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1160 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1161 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1158
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first()\u001b[22m\n\n\n  1156 |       .filter({ hasText: 'Verify Compliance' })\n  1157 |       .first();\n> 1158 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1159 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1160 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1161 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1158:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:53:36.710Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1158
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-63a3812eb8642ff1d436",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1143,
+              "column": 3
+            },
+            {
+              "title": "TC-06: Capture Pricing and Specific Goals",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 48057,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1241:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1241
+                        },
+                        "snippet": "  1239 |       .filter({ hasText: 'Calculate Specific Goal Points' })\n  1240 |       .first();\n> 1241 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1242 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1243 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1244 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1241
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first()\u001b[22m\n\n\n  1239 |       .filter({ hasText: 'Calculate Specific Goal Points' })\n  1240 |       .first();\n> 1241 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1242 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1243 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1244 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1241:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:54:25.697Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1241
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-591368b58614b9466d1a",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1226,
+              "column": 3
+            },
+            {
+              "title": "TC-07: Invite BEC Members",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 48581,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1317:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1317
+                        },
+                        "snippet": "  1315 |       .filter({ hasText: 'Invite BEC members' })\n  1316 |       .first();\n> 1317 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1318 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1319 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1320 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1317
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first()\u001b[22m\n\n\n  1315 |       .filter({ hasText: 'Invite BEC members' })\n  1316 |       .first();\n> 1317 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1318 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1319 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1320 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1317:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:55:14.679Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1317
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-fbf80a26f67ca90d01ba",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1302,
+              "column": 3
+            },
+            {
+              "title": "TC-08: Confirm Attendance & Open Evaluation",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 49790,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1380:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1380
+                        },
+                        "snippet": "  1378 |       .filter({ hasText: 'Confirm Attendance and Open Evaluation' })\n  1379 |       .first();\n> 1380 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1381 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1382 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1383 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1380
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first()\u001b[22m\n\n\n  1378 |       .filter({ hasText: 'Confirm Attendance and Open Evaluation' })\n  1379 |       .first();\n> 1380 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1381 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1382 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1383 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1380:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:56:04.181Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1380
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-050fedcbcaf2af28ab39",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1366,
+              "column": 3
+            },
+            {
+              "title": "TC-09: Capture Functionality Score",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 167810,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[SCORE] Nathi: no evaluation card for REF2026-1157 — skipping\n"
+                        },
+                        {
+                          "text": "[SCORE] Nelly: no evaluation card for REF2026-1157 — skipping\n"
+                        },
+                        {
+                          "text": "[SCORE] Thabitha: no evaluation card for REF2026-1157 — skipping\n"
+                        },
+                        {
+                          "text": "[SCORE] Maanda-awe: no evaluation card for REF2026-1157 — skipping\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:56:54.894Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-51e471e00be2df60e732",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1421,
+              "column": 3
+            },
+            {
+              "title": "TC-10: BEC Secretariat: Monitor Evaluation and Begin Calibration",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 48522,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1479:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1479
+                        },
+                        "snippet": "  1477 |       .filter({ hasText: 'Monitor Evaluation Progress' })\n  1478 |       .first();\n> 1479 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1480 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1481 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1482 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1479
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first()\u001b[22m\n\n\n  1477 |       .filter({ hasText: 'Monitor Evaluation Progress' })\n  1478 |       .first();\n> 1479 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1480 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1481 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1482 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1479:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:59:42.775Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1479
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-69c43af5b11ef04fcc3b",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1466,
+              "column": 3
+            },
+            {
+              "title": "TC-11: BEC Secretariat: Monitor Calibration and Finalise Scoring",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 48016,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1521:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1521
+                        },
+                        "snippet": "  1519 |       .filter({ hasText: 'Monitor calibration and finalise scoring' })\n  1520 |       .first();\n> 1521 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1522 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1523 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1524 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1521
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first()\u001b[22m\n\n\n  1519 |       .filter({ hasText: 'Monitor calibration and finalise scoring' })\n  1520 |       .first();\n> 1521 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1522 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1523 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1524 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1521:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T14:00:32.174Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1521
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-3905b857894ae0c5147b",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1509,
+              "column": 3
+            },
+            {
+              "title": "TC-12: BEC: Finalise Recommendation",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 48534,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1572:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1572
+                        },
+                        "snippet": "  1570 |       .filter({ hasText: 'BEC: Finalise recommendation' })\n  1571 |       .first();\n> 1572 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1573 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1574 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1575 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1572
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first()\u001b[22m\n\n\n  1570 |       .filter({ hasText: 'BEC: Finalise recommendation' })\n  1571 |       .first();\n> 1572 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1573 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1574 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1575 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1572:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T14:01:21.106Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1572
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-bda12d08723daedefcb8",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1560,
+              "column": 3
+            },
+            {
+              "title": "TC-13: Capture Outcome of the BAC",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 47899,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1627:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1627
+                        },
+                        "snippet": "  1625 |       .filter({ hasText: 'Capture outcome from the BAC' })\n  1626 |       .first();\n> 1627 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1628 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1629 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1630 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1627
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()\u001b[22m\n\n\n  1625 |       .filter({ hasText: 'Capture outcome from the BAC' })\n  1626 |       .first();\n> 1627 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1628 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1629 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1630 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1627:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T14:02:10.549Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1627
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-daf325e953f8ebada3b6",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1615,
+              "column": 3
+            },
+            {
+              "title": "TC-14: Approve Recommendation From BAC",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 48256,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1678:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1678
+                        },
+                        "snippet": "  1676 |       .filter({ hasText: 'Approve Recommendation from BAC' })\n  1677 |       .first();\n> 1678 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1679 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1680 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1681 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1678
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first()\u001b[22m\n\n\n  1676 |       .filter({ hasText: 'Approve Recommendation from BAC' })\n  1677 |       .first();\n> 1678 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1679 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1680 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1681 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1678:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T14:02:59.310Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1678
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-1cec122d7b11754c21d1",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1666,
+              "column": 3
+            },
+            {
+              "title": "TC-15: Compile and Upload Appointment Letter",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 150000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 49027,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1732:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1732
+                        },
+                        "snippet": "  1730 |       .filter({ hasText: 'Upload Appointment letter' })\n  1731 |       .first();\n> 1732 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1733 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1734 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1735 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1732
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first()\u001b[22m\n\n\n  1730 |       .filter({ hasText: 'Upload Appointment letter' })\n  1731 |       .first();\n> 1732 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1733 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1734 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1735 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1732:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T14:03:48.458Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1732
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-f18b124c3b56aecdecc3",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1720,
+              "column": 3
+            },
+            {
+              "title": "TC-16: Capture Order Details",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 150000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 49258,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first()\u001b[22m\n\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1793:29",
+                        "location": {
+                          "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                          "column": 29,
+                          "line": 1793
+                        },
+                        "snippet": "  1791 |       .filter({ hasText: 'Capture Order Details' })\n  1792 |       .first();\n> 1793 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1794 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1795 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1796 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "column": 29,
+                            "line": 1793
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first() with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first()\u001b[22m\n\n\n  1791 |       .filter({ hasText: 'Capture Order Details' })\n  1792 |       .first();\n> 1793 |     await expect(targetRow).toBeVisible({ timeout: 30000 });\n       |                             ^\n  1794 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion\n  1795 |     // flyout (\"My Items\" nav-link) can overlap the table and intercept the click. goto avoids that.\n  1796 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');\n    at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1793:29"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T14:04:38.401Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "column": 29,
+                        "line": 1793
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-78bfd3d171136ea33947",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1781,
+              "column": 3
+            },
+            {
+              "title": "TC-17: Review and Approve — Send Back for rework (negative)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "no tender pinned at \"Review and Approve Tender Details\" (looking for REF2026-1157) — run --grep \"TC-01\" first, or pass RUN_REF=<REF2026-nnnn>. Skipped so a happy-path chain run, which consumes this stage in TC-02, still reports a clean pass.",
+                      "location": {
+                        "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                        "line": 1902,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 48316,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T14:05:28.568Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "no tender pinned at \"Review and Approve Tender Details\" (looking for REF2026-1157) — run --grep \"TC-01\" first, or pass RUN_REF=<REF2026-nnnn>. Skipped so a happy-path chain run, which consumes this stage in TC-02, still reports a clean pass.",
+                          "location": {
+                            "file": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+                            "line": 1902,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "9217090214f7ff92b48d-9c0ecc07ce7011f0138e",
+              "file": "projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts",
+              "line": 1880,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T13:47:43.517Z",
+    "duration": 1113457.213,
+    "expected": 1,
+    "skipped": 1,
+    "unexpected": 15,
+    "flaky": 0
+  }
+}

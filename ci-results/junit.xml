@@ -1,0 +1,859 @@
+<testsuites id="" name="" tests="17" failures="14" skipped="1" errors="1" time="1113.457213">
+<testsuite name="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" timestamp="2026-12-14T13:47:43.949Z" hostname="" tests="17" failures="14" skipped="1" time="1098.062" errors="1">
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-01: Draft Tender" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="183.976">
+<system-out>
+<![CDATA[[CHAIN] TC-01 created tender RUN_REF=REF2026-1157 (name: )
+[CHAIN] TC-01 tender name: TC-01 Automated Draft Tender run-mxnbuujz - 90/10 Compulsory Hybrid (REF REF2026-1157)
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 180000ms exceeded." type="Error">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:816:3 › BID-SCM — BID: Supply Chain Management › TC-01: Draft Tender 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+      - waiting for locator('.ant-picker-dropdown:not(.ant-picker-dropdown-hidden)').last().locator('td[title="2026-12-17"]')
+
+
+      168 |     await dropdown.locator('.ant-picker-header-next-btn').first().click();
+      169 |   }
+    > 170 |   await cell.click();
+          |              ^
+      171 |   await dropdown.locator('.ant-picker-time-panel-column').first()
+      172 |     .locator('.ant-picker-time-panel-cell-inner')
+      173 |     .filter({ hasText: new RegExp(`^${hour}$`) }).first().click();
+        at pickAntDateTime (/home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:170:14)
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:898:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-2b842-nagement-TC-01-Draft-Tender/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-02: Review and Approve" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="49.077">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:965:3 › BID-SCM — BID: Supply Chain Management › TC-02: Review and Approve 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Review and Approve' }).first()
+
+
+      979 |       .filter({ hasText: 'Review and Approve' })
+      980 |       .first();
+    > 981 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+          |                             ^
+      982 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      983 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      984 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:981:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-4d1ad-nt-TC-02-Review-and-Approve/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-03: Publish Tender" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="66.149">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1015:3 › BID-SCM — BID: Supply Chain Management › TC-03: Publish Tender 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Publish Tender' }).first()
+
+
+      1028 |       .filter({ hasText: 'Publish Tender' })
+      1029 |       .first();
+    > 1030 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1031 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1032 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1033 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1030:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-f6405-gement-TC-03-Publish-Tender/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-04: Consolidate Supplier Responses" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="48.726">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1073:3 › BID-SCM — BID: Supply Chain Management › TC-04: Consolidate Supplier Responses 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Consolidate Responses' }).first()
+
+
+      1086 |       .filter({ hasText: 'Consolidate Responses' })
+      1087 |       .first();
+    > 1088 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1089 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1090 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1091 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1088:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-1ef8f-solidate-Supplier-Responses/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-05: Review Compliance" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="48.068">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1143:3 › BID-SCM — BID: Supply Chain Management › TC-05: Review Compliance 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Verify Compliance' }).first()
+
+
+      1156 |       .filter({ hasText: 'Verify Compliance' })
+      1157 |       .first();
+    > 1158 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1159 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1160 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1161 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1158:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-d02b2-ent-TC-05-Review-Compliance/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-06: Capture Pricing and Specific Goals" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="48.057">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1226:3 › BID-SCM — BID: Supply Chain Management › TC-06: Capture Pricing and Specific Goals 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Calculate Specific Goal Points' }).first()
+
+
+      1239 |       .filter({ hasText: 'Calculate Specific Goal Points' })
+      1240 |       .first();
+    > 1241 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1242 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1243 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1244 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1241:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-a46cd--Pricing-and-Specific-Goals/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-07: Invite BEC Members" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="48.581">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1302:3 › BID-SCM — BID: Supply Chain Management › TC-07: Invite BEC Members 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Invite BEC members' }).first()
+
+
+      1315 |       .filter({ hasText: 'Invite BEC members' })
+      1316 |       .first();
+    > 1317 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1318 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1319 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1320 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1317:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-b6380-nt-TC-07-Invite-BEC-Members/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-08: Confirm Attendance &amp; Open Evaluation" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="49.79">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1366:3 › BID-SCM — BID: Supply Chain Management › TC-08: Confirm Attendance & Open Evaluation 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Confirm Attendance and Open Evaluation' }).first()
+
+
+      1378 |       .filter({ hasText: 'Confirm Attendance and Open Evaluation' })
+      1379 |       .first();
+    > 1380 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1381 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1382 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1383 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1380:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-52727--Attendance-Open-Evaluation/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-09: Capture Functionality Score" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="167.81">
+<system-out>
+<![CDATA[[SCORE] Nathi: no evaluation card for REF2026-1157 — skipping
+[SCORE] Nelly: no evaluation card for REF2026-1157 — skipping
+[SCORE] Thabitha: no evaluation card for REF2026-1157 — skipping
+[SCORE] Maanda-awe: no evaluation card for REF2026-1157 — skipping
+]]>
+</system-out>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-10: BEC Secretariat: Monitor Evaluation and Begin Calibration" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="48.522">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1466:3 › BID-SCM — BID: Supply Chain Management › TC-10: BEC Secretariat: Monitor Evaluation and Begin Calibration 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor Evaluation Progress' }).first()
+
+
+      1477 |       .filter({ hasText: 'Monitor Evaluation Progress' })
+      1478 |       .first();
+    > 1479 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1480 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1481 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1482 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1479:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-604ba-ation-and-Begin-Calibration/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-11: BEC Secretariat: Monitor Calibration and Finalise Scoring" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="48.016">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1509:3 › BID-SCM — BID: Supply Chain Management › TC-11: BEC Secretariat: Monitor Calibration and Finalise Scoring 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Monitor calibration and finalise scoring' }).first()
+
+
+      1519 |       .filter({ hasText: 'Monitor calibration and finalise scoring' })
+      1520 |       .first();
+    > 1521 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1522 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1523 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1524 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1521:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-5be9b-ration-and-Finalise-Scoring/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-12: BEC: Finalise Recommendation" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="48.534">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1560:3 › BID-SCM — BID: Supply Chain Management › TC-12: BEC: Finalise Recommendation 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'BEC: Finalise recommendation' }).first()
+
+
+      1570 |       .filter({ hasText: 'BEC: Finalise recommendation' })
+      1571 |       .first();
+    > 1572 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1573 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1574 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1575 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1572:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-d3fb4-BEC-Finalise-Recommendation/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-13: Capture Outcome of the BAC" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="47.899">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1615:3 › BID-SCM — BID: Supply Chain Management › TC-13: Capture Outcome of the BAC 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()
+
+
+      1625 |       .filter({ hasText: 'Capture outcome from the BAC' })
+      1626 |       .first();
+    > 1627 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1628 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1629 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1630 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1627:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-d8873--Capture-Outcome-of-the-BAC/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-14: Approve Recommendation From BAC" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="48.256">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1666:3 › BID-SCM — BID: Supply Chain Management › TC-14: Approve Recommendation From BAC 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Approve Recommendation from BAC' }).first()
+
+
+      1676 |       .filter({ hasText: 'Approve Recommendation from BAC' })
+      1677 |       .first();
+    > 1678 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1679 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1680 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1681 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1678:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-bb5fd-ove-Recommendation-From-BAC/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-15: Compile and Upload Appointment Letter" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="49.027">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1720:3 › BID-SCM — BID: Supply Chain Management › TC-15: Compile and Upload Appointment Letter 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Upload Appointment letter' }).first()
+
+
+      1730 |       .filter({ hasText: 'Upload Appointment letter' })
+      1731 |       .first();
+    > 1732 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1733 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1734 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1735 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1732:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-29e17-d-Upload-Appointment-Letter/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-16: Capture Order Details" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts" time="49.258">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/video.webm]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/error-context.md]]
+
+[[ATTACHMENT|artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1781:3 › BID-SCM — BID: Supply Chain Management › TC-16: Capture Order Details 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first()
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first() with timeout 30000ms
+      - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture Order Details' }).first()
+
+
+      1791 |       .filter({ hasText: 'Capture Order Details' })
+      1792 |       .first();
+    > 1793 |     await expect(targetRow).toBeVisible({ timeout: 30000 });
+           |                             ^
+      1794 |     // Open the row by navigating to its href, not a positional click: the Workflows accordion
+      1795 |     // flyout ("My Items" nav-link) can overlap the table and intercept the click. goto avoids that.
+      1796 |     const rowHref = await targetRow.getByRole('link').first().getAttribute('href');
+        at /home/runner/work/Test-ReportsHub/Test-ReportsHub/projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts:1793:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ci-results/artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ci-results/artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/trace.zip
+    Usage:
+
+        npx playwright show-trace ci-results/artifacts/projects-bid-management-te-81464-TC-16-Capture-Order-Details/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="BID-SCM — BID: Supply Chain Management › TC-17: Review and Approve — Send Back for rework (negative)" classname="projects/bid-management/test-plans/tender-process/bid-supply-chain-management.spec.ts">
+<properties>
+<property name="skip" value="no tender pinned at &quot;Review and Approve Tender Details&quot; (looking for REF2026-1157) — run --grep &quot;TC-01&quot; first, or pass RUN_REF=&lt;REF2026-nnnn&gt;. Skipped so a happy-path chain run, which consumes this stage in TC-02, still reports a clean pass.">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>

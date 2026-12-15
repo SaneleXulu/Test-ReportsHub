@@ -23,9 +23,9 @@
   "kpis": {
     "totalPlans": 15,
     "totalRuns": 162,
-    "last7Runs": 13,
-    "last7Pass": 5,
-    "last7PassPct": 38,
+    "last7Runs": 10,
+    "last7Pass": 4,
+    "last7PassPct": 40,
     "failingFlows": 3,
     "passingFlows": 19,
     "partialFlows": 1,
@@ -5242,5 +5242,5 @@
       ]
     }
   ],
-  "generated": "2026-12-14T14:06:17.634Z"
+  "generated": "2026-12-15T20:00:19.516Z"
 }

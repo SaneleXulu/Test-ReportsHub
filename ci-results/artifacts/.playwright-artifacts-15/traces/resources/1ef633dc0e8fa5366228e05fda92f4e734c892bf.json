@@ -1,0 +1,142 @@
+{
+  "result": {
+    "totalCount": 191,
+    "items": [
+      {
+        "id": "43f303d9-4d04-4070-8c3d-dbf27e184e7c",
+        "refNumber": "CTR0728/2026-NOT0070/2026",
+        "initiator": "vuyani mutshungwana",
+        "processName": "Contract Notification Workflow",
+        "subject": "MONDAY REPRO TWO",
+        "actionText": "Confirm Action Taken",
+        "receivedOn": "2026-12-08T02:00:18.13",
+        "overdueDate": null,
+        "workflowInstanceId": "6c6f718c-a7b1-41a6-aac6-2547b6b64f69",
+        "statusFinalText": "In Progress",
+        "periodInPossession": "7 day(s) ago"
+      },
+      {
+        "id": "b59a4d6b-d3de-42e1-8885-f22da15f52d2",
+        "refNumber": "CTR0708/2026-NOT0068/2026",
+        "initiator": "vuyani mutshungwana",
+        "processName": "Contract Notification Workflow",
+        "subject": "MONDAY TESTING",
+        "actionText": "Confirm Action Taken",
+        "receivedOn": "2026-12-08T02:00:12.933",
+        "overdueDate": null,
+        "workflowInstanceId": "51f06002-3920-42c3-ac2a-eec0da408ec4",
+        "statusFinalText": "In Progress",
+        "periodInPossession": "7 day(s) ago"
+      },
+      {
+        "id": "b544c494-cc67-47c9-82d0-3d1838b0c6cd",
+        "refNumber": " REF2026-0985",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-0985 - TC-01 Automated Draft Tender run-mxd8fqn7 - 90/10 Compulsory Hybrid",
+        "actionText": "Review and Approve Tender Details",
+        "receivedOn": "2026-12-07T14:14:54.5",
+        "overdueDate": "2026-12-10T14:14:54.497",
+        "workflowInstanceId": "b1fafbc8-0548-4063-ad3a-9bde942daa44",
+        "statusFinalText": "Submitted",
+        "periodInPossession": "8 day(s) ago"
+      },
+      {
+        "id": "5abbffe2-30e1-4b6d-9198-d97f7cf2ccb8",
+        "refNumber": " REF2026-0961",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-0961 - TC-01 Automated Draft Tender run-mxd7kcwt - 90/10 Compulsory Hybrid",
+        "actionText": "Review and Approve Tender Details",
+        "receivedOn": "2026-12-07T13:50:25.097",
+        "overdueDate": "2026-12-10T13:50:25.057",
+        "workflowInstanceId": "7ccdc70e-9623-419c-b3c0-d8b7f83d44c1",
+        "statusFinalText": "Submitted",
+        "periodInPossession": "8 day(s) ago"
+      },
+      {
+        "id": "8b9bc46b-0bdf-4524-8034-2de9df1f9a14",
+        "refNumber": "CTR0682/2026-NOT0065/2026",
+        "initiator": "vuyani mutshungwana",
+        "processName": "Contract Notification Workflow",
+        "subject": "THURSDAY TEST TWO",
+        "actionText": "Confirm Action Taken",
+        "receivedOn": "2026-12-04T02:00:05.937",
+        "overdueDate": null,
+        "workflowInstanceId": "8c29448e-177c-48ed-acac-5e2d2114e1e3",
+        "statusFinalText": "In Progress",
+        "periodInPossession": "11 day(s) ago"
+      },
+      {
+        "id": "9a038b0a-6768-4098-8e7b-272644795c5f",
+        "refNumber": "CTR0614/2026-NOT0063/2026",
+        "initiator": "vuyani mutshungwana",
+        "processName": "Contract Notification Workflow",
+        "subject": "Employee Wellness Program Services Contract",
+        "actionText": "Confirm Action Taken",
+        "receivedOn": "2026-12-02T02:00:24.76",
+        "overdueDate": null,
+        "workflowInstanceId": "b7194eae-3bb5-494b-85c6-e596191b0811",
+        "statusFinalText": "In Progress",
+        "periodInPossession": "13 day(s) ago"
+      },
+      {
+        "id": "30f1d2fd-1e64-4338-9160-591f25e9cda6",
+        "refNumber": "CTR0643/2026-NOT0059/2026",
+        "initiator": "vuyani mutshungwana",
+        "processName": "Contract Notification Workflow",
+        "subject": "Environmental Compliance Monitoring Agreement",
+        "actionText": "Confirm Action Taken",
+        "receivedOn": "2026-12-02T02:00:21.577",
+        "overdueDate": null,
+        "workflowInstanceId": "656b7a8d-240a-4c3b-a1b5-5215d5cfa5d9",
+        "statusFinalText": "In Progress",
+        "periodInPossession": "13 day(s) ago"
+      },
+      {
+        "id": "80446a85-7cb8-4921-b5ab-11ad541c1ff7",
+        "refNumber": "CTR0606/2026-NOT0057/2026",
+        "initiator": "vuyani mutshungwana",
+        "processName": "Contract Notification Workflow",
+        "subject": "TESTED TWO",
+        "actionText": "Confirm Action Taken",
+        "receivedOn": "2026-12-02T02:00:18.703",
+        "overdueDate": null,
+        "workflowInstanceId": "838c2779-f5e6-41e0-920a-9699cf585ea6",
+        "statusFinalText": "In Progress",
+        "periodInPossession": "13 day(s) ago"
+      },
+      {
+        "id": "45de65c3-0ab3-4863-b441-caae7dff6009",
+        "refNumber": "CTR0598/2026-NOT0055/2026",
+        "initiator": "vuyani mutshungwana",
+        "processName": "Contract Notification Workflow",
+        "subject": "Data Archiving test",
+        "actionText": "Confirm Action Taken",
+        "receivedOn": "2026-12-02T02:00:10.87",
+        "overdueDate": null,
+        "workflowInstanceId": "2b798953-66df-4832-8409-9c4f307b84d1",
+        "statusFinalText": "In Progress",
+        "periodInPossession": "13 day(s) ago"
+      },
+      {
+        "id": "a3e586ef-38be-4d26-ab4f-5319f663e484",
+        "refNumber": "CTR0661/2026-MIL0823/2026",
+        "initiator": "System Administrator",
+        "processName": "Milestone Report Approval",
+        "subject": "millll2",
+        "actionText": "Report Progress",
+        "receivedOn": "2026-12-01T17:37:47.173",
+        "overdueDate": null,
+        "workflowInstanceId": "0d0c9585-dd56-4041-817f-846957b100a1",
+        "statusFinalText": "In Progress",
+        "periodInPossession": "14 day(s) ago"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

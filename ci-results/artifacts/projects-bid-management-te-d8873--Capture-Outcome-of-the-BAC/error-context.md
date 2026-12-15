@@ -14,14 +14,14 @@
 ```
 Error: expect(locator).toBeVisible() failed
 
-Locator: getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()
+Locator: getByRole('row').filter({ hasText: 'REF2026-1163' }).filter({ hasText: 'Capture outcome from the BAC' }).first()
 Expected: visible
 Timeout: 30000ms
 Error: element(s) not found
 
 Call log:
-  - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first() with timeout 30000ms
-  - waiting for getByRole('row').filter({ hasText: 'REF2026-1157' }).filter({ hasText: 'Capture outcome from the BAC' }).first()
+  - Expect "toBeVisible" getByRole('row').filter({ hasText: 'REF2026-1163' }).filter({ hasText: 'Capture outcome from the BAC' }).first() with timeout 30000ms
+  - waiting for getByRole('row').filter({ hasText: 'REF2026-1163' }).filter({ hasText: 'Capture outcome from the BAC' }).first()
 
 ```
 
@@ -127,7 +127,7 @@ Call log:
         - text: Period In Possession
         - separator
     - rowgroup:
-      - row "search REF2026-1082 Maand-awe Mamathuntsha Tender Process Tender REF2026-1082 - TC-01 Automated Draft Tender run-mxegtic7 - 90/10 Compulsory Hybrid Capture outcome from the BAC 08/12/2026 Adjudicate In Progress 6 day(s) ago":
+      - row "search REF2026-1082 Maand-awe Mamathuntsha Tender Process Tender REF2026-1082 - TC-01 Automated Draft Tender run-mxegtic7 - 90/10 Compulsory Hybrid Capture outcome from the BAC 08/12/2026 Adjudicate In Progress 7 day(s) ago":
         - cell "search":
           - link "search":
             - /url: /shesha/workflow-action?id=497ff1b7-dc0a-4763-8c46-56dacfe230af&todoid=13dcf427-31b5-493b-bdd9-0e2a6ff5e550
@@ -140,8 +140,8 @@ Call log:
         - cell "08/12/2026"
         - cell
         - cell "Adjudicate In Progress"
-        - cell "6 day(s) ago"
-      - row "search REF2026-1076 Maand-awe Mamathuntsha Tender Process Tender REF2026-1076 - TC-01 Automated Draft Tender run-mxeg97y2 - 90/10 Compulsory Hybrid Capture outcome from the BAC 08/12/2026 Adjudicate In Progress 6 day(s) ago":
+        - cell "7 day(s) ago"
+      - row "search REF2026-1076 Maand-awe Mamathuntsha Tender Process Tender REF2026-1076 - TC-01 Automated Draft Tender run-mxeg97y2 - 90/10 Compulsory Hybrid Capture outcome from the BAC 08/12/2026 Adjudicate In Progress 7 day(s) ago":
         - cell "search":
           - link "search":
             - /url: /shesha/workflow-action?id=94c700ab-9487-47d7-94e3-fab1e8483151&todoid=f6559832-e8c0-446d-ae9d-0629e3a44990
@@ -154,7 +154,7 @@ Call log:
         - cell "08/12/2026"
         - cell
         - cell "Adjudicate In Progress"
-        - cell "6 day(s) ago"
+        - cell "7 day(s) ago"
       - row "search REF2026-1097 Maand-awe Mamathuntsha Tender Process Tender REF2026-1097 - TC-01 Automated Draft Tender run-msimdegf - 90/10 Compulsory Hybrid Capture outcome from the BAC 07/08/2026 Adjudicate In Progress 4 month(s) ago":
         - cell "search":
           - link "search":

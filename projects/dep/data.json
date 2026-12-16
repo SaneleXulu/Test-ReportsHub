@@ -22,7 +22,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 6,
-    "totalRuns": 173,
+    "totalRuns": 175,
     "last7Runs": 10,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -2557,9 +2557,9 @@
       },
       {
         "iso": "2026-12-16",
-        "runs": 0,
+        "runs": 2,
         "passed": 0,
-        "failed": 0,
+        "failed": 2,
         "partial": 0
       },
       {
@@ -2706,23 +2706,24 @@
           "spec": "test-plans/customers/create-customer.spec.ts",
           "specHref": "test-plans/customers/create-customer.spec.ts",
           "canRun": true,
-          "badges": [
-            {
-              "kind": "updated",
-              "text": "UPDATED · spec edited after last run"
-            }
-          ],
+          "badges": [],
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-13",
+            "date": "2026-12-16",
             "result": "FAILED",
-            "duration": "127.5s",
+            "duration": "143.7s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-13/create-customer.md"
+            "reportHref": "test-reports/2026-12-16/create-customer.md"
           },
-          "runCount": 83,
+          "runCount": 84,
           "history": [
+            {
+              "date": "2026-12-16",
+              "result": "FAILED",
+              "duration": "143.7s",
+              "variant": null
+            },
             {
               "date": "2026-12-13",
               "result": "FAILED",
@@ -2788,12 +2789,6 @@
               "result": "FAILED",
               "duration": "127.1s",
               "variant": null
-            },
-            {
-              "date": "2026-12-02",
-              "result": "FAILED",
-              "duration": "124.2s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2811,23 +2806,24 @@
           "spec": "test-plans/service-requests/create-service-request-v2.spec.ts",
           "specHref": "test-plans/service-requests/create-service-request-v2.spec.ts",
           "canRun": true,
-          "badges": [
-            {
-              "kind": "updated",
-              "text": "UPDATED · plan edited after last run"
-            }
-          ],
+          "badges": [],
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-13",
+            "date": "2026-12-16",
             "result": "FAILED",
-            "duration": "2.2s",
+            "duration": "3.3s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-13/create-service-request-v2.md"
+            "reportHref": "test-reports/2026-12-16/create-service-request-v2.md"
           },
-          "runCount": 88,
+          "runCount": 89,
           "history": [
+            {
+              "date": "2026-12-16",
+              "result": "FAILED",
+              "duration": "3.3s",
+              "variant": null
+            },
             {
               "date": "2026-12-13",
               "result": "FAILED",
@@ -2893,12 +2889,6 @@
               "result": "FAILED",
               "duration": "3.2s",
               "variant": null
-            },
-            {
-              "date": "2026-12-02",
-              "result": "FAILED",
-              "duration": "3.3s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2930,6 +2920,29 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-16",
+      "runs": [
+        {
+          "plan": "test-plans/customers/create-customer.md",
+          "planDisplay": "customers/create-customer.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "143.7s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-16/create-customer.md"
+        },
+        {
+          "plan": "test-plans/service-requests/create-service-request-v2.md",
+          "planDisplay": "service-requests/create-service-request-v2.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "3.3s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-16/create-service-request-v2.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "runs": [
@@ -4938,5 +4951,5 @@
       ]
     }
   ],
-  "generated": "2026-12-15T20:00:19.457Z"
+  "generated": "2026-12-16T12:52:02.011Z"
 }

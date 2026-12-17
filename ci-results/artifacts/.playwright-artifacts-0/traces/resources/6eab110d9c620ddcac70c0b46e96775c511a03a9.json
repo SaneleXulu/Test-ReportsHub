@@ -1,0 +1,222 @@
+{
+  "result": {
+    "totalCount": 395,
+    "items": [
+      {
+        "id": "44ccb5f9-f3eb-46f8-8f69-5a0728e6e18b",
+        "registrationNumber": "QAV971352632",
+        "odometer": 99999.0,
+        "odometerReadingDate": "2026-11-06T00:00:00",
+        "emsVehicleType": {
+          "id": "093c41cc-58fa-401a-b442-e15165a0f40d",
+          "_displayName": "Ambulance - (BLS) x"
+        },
+        "skillType": 1,
+        "status": 1,
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      },
+      {
+        "id": "db40cd7b-cd5c-4860-8a40-b2ef53ab2dcc",
+        "registrationNumber": "QAV893659803",
+        "odometer": 12345.0,
+        "odometerReadingDate": "2026-10-13T00:00:00",
+        "emsVehicleType": {
+          "id": "093c41cc-58fa-401a-b442-e15165a0f40d",
+          "_displayName": "Ambulance - (BLS) x"
+        },
+        "skillType": 1,
+        "status": 1,
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      },
+      {
+        "id": "6dab409d-ef2a-484f-8574-4dc2de894faf",
+        "registrationNumber": "QAV891116656",
+        "odometer": 99999.0,
+        "odometerReadingDate": "2026-10-13T00:00:00",
+        "emsVehicleType": {
+          "id": "093c41cc-58fa-401a-b442-e15165a0f40d",
+          "_displayName": "Ambulance - (BLS) x"
+        },
+        "skillType": 1,
+        "status": 1,
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      },
+      {
+        "id": "4b0d7f67-b196-4ba3-ba99-dd7d94f52596",
+        "registrationNumber": "CAD123NC",
+        "odometer": 1233.0,
+        "odometerReadingDate": "2026-10-09T00:00:00",
+        "emsVehicleType": {
+          "id": "093c41cc-58fa-401a-b442-e15165a0f40d",
+          "_displayName": "Ambulance - (BLS) x"
+        },
+        "skillType": 1,
+        "status": 1,
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      },
+      {
+        "id": "c715b48c-55a1-4d39-802f-0a51d135e164",
+        "registrationNumber": "QAV360923563",
+        "odometer": 99999.0,
+        "odometerReadingDate": "2026-10-07T00:00:00",
+        "emsVehicleType": {
+          "id": "093c41cc-58fa-401a-b442-e15165a0f40d",
+          "_displayName": "Ambulance - (BLS) x"
+        },
+        "skillType": 1,
+        "status": 1,
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      },
+      {
+        "id": "f76c673c-3932-4697-9b4d-16f16e9a6f4a",
+        "registrationNumber": "QAV845559489",
+        "odometer": 99999.0,
+        "odometerReadingDate": "2026-10-01T00:00:00",
+        "emsVehicleType": {
+          "id": "093c41cc-58fa-401a-b442-e15165a0f40d",
+          "_displayName": "Ambulance - (BLS) x"
+        },
+        "skillType": 1,
+        "status": 1,
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      },
+      {
+        "id": "ab68dbc4-61bd-459b-8849-87f818930fe9",
+        "registrationNumber": "QAV868197346",
+        "odometer": 12345.0,
+        "odometerReadingDate": "2026-10-01T00:00:00",
+        "emsVehicleType": {
+          "id": "093c41cc-58fa-401a-b442-e15165a0f40d",
+          "_displayName": "Ambulance - (BLS) x"
+        },
+        "skillType": 1,
+        "status": 1,
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      },
+      {
+        "id": "ff05ea99-317a-484e-855c-659eaa20033f",
+        "registrationNumber": "QAV848694718",
+        "odometer": 12345.0,
+        "odometerReadingDate": "2026-10-01T00:00:00",
+        "emsVehicleType": {
+          "id": "093c41cc-58fa-401a-b442-e15165a0f40d",
+          "_displayName": "Ambulance - (BLS) x"
+        },
+        "skillType": 1,
+        "status": 1,
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      },
+      {
+        "id": "d81820ad-2ddd-4ca5-9426-b70849b6a871",
+        "registrationNumber": "PPT123GP",
+        "odometer": 120.0,
+        "odometerReadingDate": "2026-09-02T00:00:00",
+        "emsVehicleType": {
+          "id": "71eea77d-5304-437e-b97e-6c77a6fac9ac",
+          "_displayName": "Planned Patient Transport"
+        },
+        "skillType": 5,
+        "status": 1,
+        "dispatchBase": {
+          "id": "363b807e-5263-4f59-8421-863e2798dba1",
+          "_displayName": "Mediclinic Kimberley Hospital"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      },
+      {
+        "id": "03b17e4d-282a-475e-ac2c-d662140140d7",
+        "registrationNumber": "REG123GP",
+        "odometer": 120.0,
+        "odometerReadingDate": "2026-08-31T00:00:00",
+        "emsVehicleType": {
+          "id": "093c41cc-58fa-401a-b442-e15165a0f40d",
+          "_displayName": "Ambulance - (BLS) x"
+        },
+        "skillType": 1,
+        "status": 1,
+        "dispatchBase": {
+          "id": "e7e09e33-4d08-4baf-81f1-6e057edc4fcb",
+          "_displayName": "Kimberley EMS Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

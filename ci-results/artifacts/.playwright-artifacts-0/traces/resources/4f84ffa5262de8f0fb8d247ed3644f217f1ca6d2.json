@@ -1,0 +1,33 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "131710b8-6a29-44ec-9b99-f124377291e5",
+        "registrationNumber": "AUTO TEST NC",
+        "odometer": 100.0,
+        "odometerReadingDate": "2026-06-17T00:00:00",
+        "emsVehicleType": {
+          "id": "87b72b36-50d4-48ef-9fc5-cf008e29afcb",
+          "_displayName": "Auto Test Ambulance"
+        },
+        "skillType": 5,
+        "status": 1,
+        "dispatchBase": {
+          "id": "b8f8947d-ccf2-48e6-9556-499da9202fc2",
+          "_displayName": "Auto Test Station"
+        },
+        "area": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard",
+          "partOf": null
+        }
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

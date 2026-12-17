@@ -1,0 +1,21 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "a76a22a8-4b8d-413d-bf7c-019f7e415635",
+        "refNo": "Device000045",
+        "name": "Auto Test Device",
+        "model": " x",
+        "simCardNo": "89370000000022099999",
+        "deviceOperatingSystem": 2,
+        "registrationNumber": null
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

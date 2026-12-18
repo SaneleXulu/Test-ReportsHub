@@ -1,0 +1,82 @@
+{
+  "result": {
+    "totalCount": 35,
+    "items": [
+      {
+        "id": "bac80857-e89f-41a5-a257-0a8c1feb19a1",
+        "levels": 1,
+        "name": "Primary Hospital",
+        "markerUrl": "/markers/facilities/hospital.svg",
+        "category": 1
+      },
+      {
+        "id": "568282d4-b89e-43b2-8e80-10bebf04e7de",
+        "levels": 0,
+        "name": "Central Hospital",
+        "markerUrl": "/markers/facilities/hospital.svg",
+        "category": 1
+      },
+      {
+        "id": "24e4e2cd-d6dc-4a4a-8cb5-152af734e389",
+        "levels": 0,
+        "name": "Specialised Hospital",
+        "markerUrl": "/markers/facilities/hospital.svg",
+        "category": 1
+      },
+      {
+        "id": "4e9e756f-5a48-4c83-8c0b-172be5e287f3",
+        "levels": 1,
+        "name": "QA Site Type 1783388635963",
+        "markerUrl": "/markers/facilities/test.svg",
+        "category": 1
+      },
+      {
+        "id": "c21df05e-1ee7-418d-84b8-2ea69d18e1e3",
+        "levels": 1,
+        "name": "QA Site Type 1783216070159",
+        "markerUrl": "/markers/facilities/test.svg",
+        "category": 1
+      },
+      {
+        "id": "0636f144-e86e-42e6-974a-341c9ac3a139",
+        "levels": 1,
+        "name": "QA Site Type 1783495494090",
+        "markerUrl": "/markers/facilities/test.svg",
+        "category": 1
+      },
+      {
+        "id": "a9f317b4-e651-440e-a6ed-39afe3fdff34",
+        "levels": 1,
+        "name": "QA Site Type 1782393575314",
+        "markerUrl": "/markers/facilities/test.svg",
+        "category": 1
+      },
+      {
+        "id": "bdda45dd-cb44-4f3e-9210-492e9c48a556",
+        "levels": 3,
+        "name": "District Hospital",
+        "markerUrl": "/markers/facilities/hospital.svg",
+        "category": 1
+      },
+      {
+        "id": "f16269ae-1557-483f-91cd-500ecdc0a4c7",
+        "levels": 2,
+        "name": "Regional Hospital",
+        "markerUrl": "/markers/facilities/hospital.svg",
+        "category": 1
+      },
+      {
+        "id": "aeb9f8d6-7abb-40be-99f3-590c88bfa59e",
+        "levels": 1,
+        "name": "QA Site Type 1793970968663",
+        "markerUrl": "/markers/facilities/test.svg",
+        "category": 1
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

@@ -1,12 +1,12 @@
 {
   "totalPlans": 46,
-  "totalRuns": 2112,
+  "totalRuns": 2132,
   "last7Runs": 140,
   "last7Pass": 56,
   "last7PassPct": 40,
   "failingFlows": 31,
   "lastRun": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "result": "FAILED",
     "plan": "test-plans/auth/01-authentication-account-creation.md"
   }

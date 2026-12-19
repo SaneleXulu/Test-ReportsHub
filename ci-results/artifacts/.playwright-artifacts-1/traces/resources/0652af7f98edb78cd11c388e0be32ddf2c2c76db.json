@@ -1,0 +1,21 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "9fe9d33a-8d94-422b-8f42-67dfde392b88",
+        "crewNumber": "AutoTestCrew 003",
+        "crewMember": "Auto Test Resource",
+        "skillType": [
+          1
+        ],
+        "crewStation": "Auto Test Station"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

@@ -1,0 +1,52 @@
+{
+  "result": {
+    "totalCount": 18,
+    "items": [
+      {
+        "id": "c278c701-2874-420d-9cb9-ade25d64b301",
+        "name": "Back-end Administrator"
+      },
+      {
+        "id": "ed46831c-963f-4dd2-be98-2f886c5578d2",
+        "name": "CAD Call Taker"
+      },
+      {
+        "id": "5f3bb151-b2ff-47be-b30f-ef0592c67ff2",
+        "name": "CAD Control Centre Manager"
+      },
+      {
+        "id": "1b6e6df1-1c2d-402d-8734-6b75dde3d70d",
+        "name": "CAD Dispatcher"
+      },
+      {
+        "id": "08f74806-386b-4015-bae7-e562c7b326a7",
+        "name": "CAD Provincial Manager"
+      },
+      {
+        "id": "4739a1c7-7096-448a-9c3c-0d006a3ba246",
+        "name": "CAD Regional Manager"
+      },
+      {
+        "id": "2daf63d6-390e-4600-aea9-cf9192770dec",
+        "name": "CAD Responder"
+      },
+      {
+        "id": "80b24f2d-e568-4b9f-a7b0-0befced3e3c8",
+        "name": "Configurator"
+      },
+      {
+        "id": "b0f6c7f9-3237-41bb-adf5-1c2fe1e40652",
+        "name": "PPT Booker"
+      },
+      {
+        "id": "a9035461-d3c4-45f1-ab32-bedd9662c301",
+        "name": "PPT Dispatcher"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

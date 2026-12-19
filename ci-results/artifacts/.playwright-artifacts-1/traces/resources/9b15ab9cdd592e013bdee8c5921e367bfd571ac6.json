@@ -1,0 +1,142 @@
+{
+  "result": {
+    "totalCount": 5,
+    "items": [
+      {
+        "id": "180133ed-33a1-4ee1-8c89-ad381aafd615",
+        "vehicle": {
+          "id": "131710b8-6a29-44ec-9b99-f124377291e5",
+          "registrationNumber": "AUTO TEST NC"
+        },
+        "shift": {
+          "id": "2775553a-d1a1-4eb5-b882-970cfdf0537a",
+          "name": "Day Shift",
+          "startTime": 25200,
+          "endTime": 84600
+        },
+        "assignmentDay": "2026-10-13T00:00:00",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "b8f8947d-ccf2-48e6-9556-499da9202fc2",
+          "_displayName": "Auto Test Station"
+        },
+        "person": {
+          "id": "83c5b9fb-90ee-462d-b7a8-fbafd9fda1d3",
+          "fullName": "Auto Test Resource"
+        }
+      },
+      {
+        "id": "cdce0155-5723-436b-9682-699cb0d85480",
+        "vehicle": {
+          "id": "131710b8-6a29-44ec-9b99-f124377291e5",
+          "registrationNumber": "AUTO TEST NC"
+        },
+        "shift": {
+          "id": "2775553a-d1a1-4eb5-b882-970cfdf0537a",
+          "name": "Day Shift",
+          "startTime": 25200,
+          "endTime": 84600
+        },
+        "assignmentDay": "2026-10-07T00:00:00",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "b8f8947d-ccf2-48e6-9556-499da9202fc2",
+          "_displayName": "Auto Test Station"
+        },
+        "person": {
+          "id": "83c5b9fb-90ee-462d-b7a8-fbafd9fda1d3",
+          "fullName": "Auto Test Resource"
+        }
+      },
+      {
+        "id": "a7f51a2f-b549-4cc8-b442-de3ac85ecdf2",
+        "vehicle": {
+          "id": "131710b8-6a29-44ec-9b99-f124377291e5",
+          "registrationNumber": "AUTO TEST NC"
+        },
+        "shift": {
+          "id": "2775553a-d1a1-4eb5-b882-970cfdf0537a",
+          "name": "Day Shift",
+          "startTime": 25200,
+          "endTime": 84600
+        },
+        "assignmentDay": "2026-10-01T00:00:00",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "b8f8947d-ccf2-48e6-9556-499da9202fc2",
+          "_displayName": "Auto Test Station"
+        },
+        "person": {
+          "id": "83c5b9fb-90ee-462d-b7a8-fbafd9fda1d3",
+          "fullName": "Auto Test Resource"
+        }
+      },
+      {
+        "id": "cbcc8a11-9ae1-41b7-b85a-9b6293de77d5",
+        "vehicle": {
+          "id": "131710b8-6a29-44ec-9b99-f124377291e5",
+          "registrationNumber": "AUTO TEST NC"
+        },
+        "shift": {
+          "id": "2775553a-d1a1-4eb5-b882-970cfdf0537a",
+          "name": "Day Shift",
+          "startTime": 25200,
+          "endTime": 84600
+        },
+        "assignmentDay": "2026-09-02T00:00:00",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "b8f8947d-ccf2-48e6-9556-499da9202fc2",
+          "_displayName": "Auto Test Station"
+        },
+        "person": {
+          "id": "83c5b9fb-90ee-462d-b7a8-fbafd9fda1d3",
+          "fullName": "Auto Test Resource"
+        }
+      },
+      {
+        "id": "b519bf9a-95e5-4ebc-9d47-a98aa62f1257",
+        "vehicle": {
+          "id": "131710b8-6a29-44ec-9b99-f124377291e5",
+          "registrationNumber": "AUTO TEST NC"
+        },
+        "shift": {
+          "id": "2775553a-d1a1-4eb5-b882-970cfdf0537a",
+          "name": "Day Shift",
+          "startTime": 25200,
+          "endTime": 84600
+        },
+        "assignmentDay": "2026-08-12T00:00:00",
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        },
+        "dispatchBase": {
+          "id": "b8f8947d-ccf2-48e6-9556-499da9202fc2",
+          "_displayName": "Auto Test Station"
+        },
+        "person": {
+          "id": "83c5b9fb-90ee-462d-b7a8-fbafd9fda1d3",
+          "fullName": "Auto Test Resource"
+        }
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

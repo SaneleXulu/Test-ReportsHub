@@ -1,0 +1,32 @@
+{
+  "result": {
+    "totalCount": 5,
+    "items": [
+      {
+        "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+        "name": "Frances Baard"
+      },
+      {
+        "id": "f7796275-0df8-4266-aee1-a3636be750b5",
+        "name": "John Taolo Gaetsewe"
+      },
+      {
+        "id": "68cc7fe9-3720-432d-b705-c414dcfd6f0f",
+        "name": "Namakwa District"
+      },
+      {
+        "id": "20c2f966-fe9f-43be-ae2a-2315ec08ab46",
+        "name": "Pixley ka Seme"
+      },
+      {
+        "id": "c29b356f-3276-4ba4-9228-2d5c40a52b17",
+        "name": "Z F Mgcawu"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

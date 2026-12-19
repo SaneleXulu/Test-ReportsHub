@@ -27,7 +27,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 1,
-    "totalRuns": 110,
+    "totalRuns": 111,
     "last7Runs": 5,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -2583,9 +2583,9 @@
       },
       {
         "iso": "2026-12-19",
-        "runs": 0,
+        "runs": 1,
         "passed": 0,
-        "failed": 0,
+        "failed": 1,
         "partial": 0
       }
     ]
@@ -2606,14 +2606,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "result": "FAILED",
-            "duration": "1156.3s",
+            "duration": "1106.5s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-18/bid-supply-chain-management.md"
+            "reportHref": "test-reports/2026-12-19/bid-supply-chain-management.md"
           },
-          "runCount": 110,
+          "runCount": 111,
           "history": [
+            {
+              "date": "2026-12-19",
+              "result": "FAILED",
+              "duration": "1106.5s",
+              "variant": null
+            },
             {
               "date": "2026-12-18",
               "result": "FAILED",
@@ -2679,12 +2685,6 @@
               "result": "FAILED",
               "duration": "1013.3s",
               "variant": null
-            },
-            {
-              "date": "2026-12-05",
-              "result": "FAILED",
-              "duration": "1071.8s",
-              "variant": null
             }
           ],
           "bugs": [
@@ -2702,6 +2702,20 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-19",
+      "runs": [
+        {
+          "plan": "test-plans/tender-process/bid-supply-chain-management.md",
+          "planDisplay": "tender-process/bid-supply-chain-management.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "1106.5s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-19/bid-supply-chain-management.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "runs": [
@@ -4163,5 +4177,5 @@
       ]
     }
   ],
-  "generated": "2026-12-18T05:43:04.715Z"
+  "generated": "2026-12-19T05:39:07.134Z"
 }

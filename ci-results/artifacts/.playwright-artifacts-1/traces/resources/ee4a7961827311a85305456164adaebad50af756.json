@@ -1,0 +1,16 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "ed46831c-963f-4dd2-be98-2f886c5578d2",
+        "name": "CAD Call Taker"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

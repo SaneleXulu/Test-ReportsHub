@@ -1,0 +1,30 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "83c5b9fb-90ee-462d-b7a8-fbafd9fda1d3",
+        "firstName": "Auto",
+        "lastName": "Test Resource",
+        "userName": "autotestresource",
+        "emailAddress1": "autotestresource@example.com",
+        "mobileNumber1": "0818400598",
+        "position": 3,
+        "skillType": " Basic Ambulance Assistants",
+        "dispatchBase": {
+          "id": "b8f8947d-ccf2-48e6-9556-499da9202fc2",
+          "_displayName": "Auto Test Station"
+        },
+        "dispatchArea": {
+          "id": "4329fe68-acc8-4053-8e1f-99c88cb447b9",
+          "_displayName": "Frances Baard"
+        }
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

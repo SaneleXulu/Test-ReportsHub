@@ -1,0 +1,19 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "472d3ccb-ea03-4b71-952b-ce18115f7faf",
+        "levels": 2,
+        "name": "Auto Test Site Type",
+        "markerUrl": "/markers/facilities/clinic.svg",
+        "category": 1
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

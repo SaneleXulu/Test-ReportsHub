@@ -22,10 +22,10 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 15,
-    "totalRuns": 165,
-    "last7Runs": 3,
+    "totalRuns": 166,
+    "last7Runs": 4,
     "last7Pass": 1,
-    "last7PassPct": 33,
+    "last7PassPct": 25,
     "failingFlows": 3,
     "passingFlows": 19,
     "partialFlows": 1,
@@ -2564,9 +2564,9 @@
       },
       {
         "iso": "2026-12-24",
-        "runs": 0,
+        "runs": 1,
         "passed": 0,
-        "failed": 0,
+        "failed": 1,
         "partial": 0
       },
       {
@@ -2601,14 +2601,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-23",
+            "date": "2026-12-24",
             "result": "FAILED",
-            "duration": "421.1s",
+            "duration": "469.7s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-23/admin-functions-crud.md"
+            "reportHref": "test-reports/2026-12-24/admin-functions-crud.md"
           },
-          "runCount": 76,
+          "runCount": 77,
           "history": [
+            {
+              "date": "2026-12-24",
+              "result": "FAILED",
+              "duration": "469.7s",
+              "variant": null
+            },
             {
               "date": "2026-12-23",
               "result": "FAILED",
@@ -2673,12 +2679,6 @@
               "date": "2026-12-03",
               "result": "FAILED",
               "duration": "505.8s",
-              "variant": null
-            },
-            {
-              "date": "2026-12-02",
-              "result": "FAILED",
-              "duration": "454.3s",
               "variant": null
             }
           ],
@@ -3398,6 +3398,20 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-24",
+      "runs": [
+        {
+          "plan": "test-plans/administrative-functions/admin-functions-crud.md",
+          "planDisplay": "administrative-functions/admin-functions-crud.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "469.7s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-24/admin-functions-crud.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "runs": [
@@ -5274,5 +5288,5 @@
       ]
     }
   ],
-  "generated": "2026-12-23T06:33:53.904Z"
+  "generated": "2026-12-24T06:40:06.345Z"
 }

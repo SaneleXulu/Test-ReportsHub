@@ -16,7 +16,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 3,
-    "totalRuns": 112,
+    "totalRuns": 113,
     "last7Runs": 7,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -2537,9 +2537,9 @@
       },
       {
         "iso": "2026-12-28",
-        "runs": 0,
+        "runs": 1,
         "passed": 0,
-        "failed": 0,
+        "failed": 1,
         "partial": 0
       },
       {
@@ -2595,14 +2595,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-27",
+            "date": "2026-12-28",
             "result": "FAILED",
-            "duration": "931.5s",
+            "duration": "628.5s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-27/register-and-upload-invoice.md"
+            "reportHref": "test-reports/2026-12-28/register-and-upload-invoice.md"
           },
-          "runCount": 112,
+          "runCount": 113,
           "history": [
+            {
+              "date": "2026-12-28",
+              "result": "FAILED",
+              "duration": "628.5s",
+              "variant": null
+            },
             {
               "date": "2026-12-27",
               "result": "FAILED",
@@ -2668,12 +2674,6 @@
               "result": "FAILED",
               "duration": "977.7s",
               "variant": null
-            },
-            {
-              "date": "2026-12-15",
-              "result": "FAILED",
-              "duration": "915.4s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2728,6 +2728,20 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-28",
+      "runs": [
+        {
+          "plan": "test-plans/BAS/register-and-upload-invoice.md",
+          "planDisplay": "BAS/register-and-upload-invoice.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "628.5s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-28/register-and-upload-invoice.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "runs": [
@@ -4297,5 +4311,5 @@
       ]
     }
   ],
-  "generated": "2026-12-27T05:58:43.649Z"
+  "generated": "2026-12-28T06:27:33.397Z"
 }

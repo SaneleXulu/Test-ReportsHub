@@ -28,7 +28,7 @@
   "kpis": {
     "totalPlans": 1,
     "totalRuns": 119,
-    "last7Runs": 7,
+    "last7Runs": 6,
     "last7Pass": 0,
     "last7PassPct": 0,
     "failingFlows": 1,
@@ -2602,7 +2602,12 @@
           "spec": "test-plans/tender-process/bid-supply-chain-management.spec.ts",
           "specHref": "test-plans/tender-process/bid-supply-chain-management.spec.ts",
           "canRun": true,
-          "badges": [],
+          "badges": [
+            {
+              "kind": "updated",
+              "text": "UPDATED · plan edited after last run"
+            }
+          ],
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
@@ -4289,5 +4294,5 @@
       ]
     }
   ],
-  "generated": "2026-12-28T06:27:33.572Z"
+  "generated": "2026-12-29T07:42:15.445Z"
 }

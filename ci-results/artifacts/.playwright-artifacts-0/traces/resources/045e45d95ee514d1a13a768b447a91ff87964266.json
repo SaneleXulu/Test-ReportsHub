@@ -1,0 +1,28 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "de112462-8375-4e28-846d-79e07b054402",
+        "criterion": {
+          "id": "38090181-c972-452a-a5a7-6d7feacff755",
+          "refNo": "TEC-01",
+          "title": "Technical Capability",
+          "description": "Demonstrated technical capability and relevant experience",
+          "maxPoints": 100.0
+        },
+        "score": 0.0,
+        "comments": null,
+        "partOf": {
+          "id": "0098741e-16f4-4892-86f4-5b8a66352b38",
+          "_displayName": ""
+        }
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

@@ -1,0 +1,72 @@
+{
+  "result": {
+    "totalCount": 4,
+    "items": [
+      {
+        "id": "d2a62d49-62cb-4043-a925-1d11aabf7d92",
+        "member": {
+          "id": "42b35237-19c9-4b14-99ab-6b7609b8f58b",
+          "_displayName": "Nkosinathi Sibiya"
+        },
+        "jobTitle": "Tender SCM practitioner",
+        "email": "nkosinathi.sibiya@boxfusion.io",
+        "presentAtEvaluation": false,
+        "partOf": {
+          "id": "69c1fba6-932a-470d-bbfb-21443a89a31e",
+          "_displayName": null
+        },
+        "isSystemUser": false
+      },
+      {
+        "id": "0963ccf5-bf89-432e-bd3f-4940ecb09935",
+        "member": {
+          "id": "9efade3a-30c7-444f-b37b-260ff432f367",
+          "_displayName": "Maand-awe Mamathuntsha"
+        },
+        "jobTitle": "Tender SCM practitioner",
+        "email": "Maad-we@gmail.com",
+        "presentAtEvaluation": true,
+        "partOf": {
+          "id": "69c1fba6-932a-470d-bbfb-21443a89a31e",
+          "_displayName": null
+        },
+        "isSystemUser": false
+      },
+      {
+        "id": "eb66464d-1f72-4a48-8175-609381331dc2",
+        "member": {
+          "id": "6a099fa8-e461-4009-bdd2-e18c86a3d30f",
+          "_displayName": "Nelly Tears"
+        },
+        "jobTitle": "Tender SCM practitioner",
+        "email": "nelly@gmail.com",
+        "presentAtEvaluation": false,
+        "partOf": {
+          "id": "69c1fba6-932a-470d-bbfb-21443a89a31e",
+          "_displayName": null
+        },
+        "isSystemUser": false
+      },
+      {
+        "id": "91ad6487-ebb8-49ea-862a-ef1185421f81",
+        "member": {
+          "id": "5bb10048-98a8-4e3f-9f81-9f577031a66c",
+          "_displayName": "Thabitha Modula"
+        },
+        "jobTitle": "Tender SCM practitioner",
+        "email": "thabitha.modula@boxfusion.io",
+        "presentAtEvaluation": false,
+        "partOf": {
+          "id": "69c1fba6-932a-470d-bbfb-21443a89a31e",
+          "_displayName": null
+        },
+        "isSystemUser": false
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

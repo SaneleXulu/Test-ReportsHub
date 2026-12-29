@@ -1,0 +1,37 @@
+{
+  "result": {
+    "id": "a4c3b9dc-b4ec-4e72-8df9-a63b7b2412b3",
+    "model": {
+      "id": "9aabc694-f5c6-4e35-8a09-babb3d2297c7",
+      "briefingSessionMethod": 3,
+      "briefingSessionOnlineUrl": "https://teams.microsoft.com/l/meetup-join/tc02-automated",
+      "briefingSessionRequirement": 2,
+      "briefingSessionStartTime": "2027-01-01T10:00:00",
+      "briefingSessionVenue": "Boardroom A, Head Office",
+      "closingDateTime": "2027-01-28T17:00:00",
+      "description": "Automated TC-01 draft tender created via Playwright on the QA site.",
+      "evaluationFramework": 1,
+      "isOnProcurementPlan": null,
+      "name": "TC-01 Automated Draft Tender run-my8e5p9y - 90/10 Compulsory Hybrid",
+      "procurementPlanItem": null,
+      "publicationDate": "2027-01-02T09:00:00",
+      "requisitionDoc": null,
+      "rfxDocument": "bee65f08-e36e-4550-9730-b13fa949eb21",
+      "technicalContactEmail": "maanda.test@example.com",
+      "technicalContactName": "Maanda Mamathuntsha",
+      "technicalContactTelephone": "0123456789",
+      "technicalEvaluation": {
+        "id": "69c1fba6-932a-470d-bbfb-21443a89a31e",
+        "minScore": 60.0000,
+        "totalScore": 100.0000
+      }
+    },
+    "refNumber": " REF2026-1291",
+    "workflowDefinition": "40acb677-8484-4777-ad8c-1922b339aa84"
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

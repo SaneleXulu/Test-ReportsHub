@@ -1,0 +1,22 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "0df69d51-1bd7-4114-84b6-714f53dde0ab",
+        "supplier": {
+          "id": "c68186d6-43d8-4f64-8c1e-c86950f3e68a",
+          "name": "A & A Stationers "
+        },
+        "contactEmail": "philippa.dufana@stationers.com",
+        "bidPriceInclTax": 30000.00000,
+        "capturingComments": null
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

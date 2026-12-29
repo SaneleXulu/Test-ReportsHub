@@ -1,0 +1,112 @@
+{
+  "result": {
+    "totalCount": 530,
+    "items": [
+      {
+        "id": "a4c3b9dc-b4ec-4e72-8df9-a63b7b2412b3",
+        "refNumber": " REF2026-1291",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1291 - TC-01 Automated Draft Tender run-my8e5p9y - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-29T09:35:37.78",
+        "workflowInstanceId": "a4c3b9dc-b4ec-4e72-8df9-a63b7b2412b3",
+        "statusFinalText": "Submitted",
+        "currentTask": "Review and Approve Tender Details"
+      },
+      {
+        "id": "f9072a4d-8481-4cfb-b955-a9aebfa77430",
+        "refNumber": " REF2026-1284",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1284 - TC-01 Automated Draft Tender run-my825lz2 - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-29T03:59:40.93",
+        "workflowInstanceId": "f9072a4d-8481-4cfb-b955-a9aebfa77430",
+        "statusFinalText": "Adjudicate In Progress",
+        "currentTask": "Upload Appointment letter"
+      },
+      {
+        "id": "fd946705-d1d8-494d-ad8c-07a73decf64c",
+        "refNumber": " REF2026-1279",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1279 - TC-01 Automated Draft Tender run-my6v6r91 - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-28T07:56:47.053",
+        "workflowInstanceId": "fd946705-d1d8-494d-ad8c-07a73decf64c",
+        "statusFinalText": "Adjudicate In Progress",
+        "currentTask": "Upload Appointment letter"
+      },
+      {
+        "id": "acb7848c-a071-4551-a93b-2378464dfaa7",
+        "refNumber": " REF2026-1275",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1275 - TC-01 Automated Draft Tender run-my6mkpvj - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-28T03:55:45.32",
+        "workflowInstanceId": "acb7848c-a071-4551-a93b-2378464dfaa7",
+        "statusFinalText": "Adjudicate In Progress",
+        "currentTask": "Upload Appointment letter"
+      },
+      {
+        "id": "0988e179-d735-4203-8257-1574cf4556ab",
+        "refNumber": " REF2026-1270",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1270 - TC-01 Automated Draft Tender run-my5esylf - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-27T07:30:23.31",
+        "workflowInstanceId": "0988e179-d735-4203-8257-1574cf4556ab",
+        "statusFinalText": "Adjudicate In Progress",
+        "currentTask": "Upload Appointment letter"
+      },
+      {
+        "id": "5dcf2a21-619a-47e4-aba9-532e4c95dd06",
+        "refNumber": " REF2026-1265",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1265 - TC-01 Automated Draft Tender run-my5741ma - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-27T03:55:05.09",
+        "workflowInstanceId": "5dcf2a21-619a-47e4-aba9-532e4c95dd06",
+        "statusFinalText": "Adjudicate In Progress",
+        "currentTask": "Upload Appointment letter"
+      },
+      {
+        "id": "c9033024-aab6-49dc-b179-2c238676ebe7",
+        "refNumber": " REF2026-1259",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1259 - TC-01 Automated Draft Tender run-my403oyu - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-26T07:51:05.12",
+        "workflowInstanceId": "c9033024-aab6-49dc-b179-2c238676ebe7",
+        "statusFinalText": "Adjudicate In Progress",
+        "currentTask": "Upload Appointment letter"
+      },
+      {
+        "id": "8bde2bd7-217f-442b-b72b-ed90349ebebd",
+        "refNumber": " REF2026-1254",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1254 - TC-01 Automated Draft Tender run-my3rqa2n - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-26T03:57:00.597",
+        "workflowInstanceId": "8bde2bd7-217f-442b-b72b-ed90349ebebd",
+        "statusFinalText": "Adjudicate In Progress",
+        "currentTask": "Upload Appointment letter"
+      },
+      {
+        "id": "3a30d1f3-546f-42d3-9e80-0c1d8969ae40",
+        "refNumber": " REF2026-1250",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1250 - TC-01 Automated Draft Tender run-my2kn4k4 - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-25T07:50:30.057",
+        "workflowInstanceId": "3a30d1f3-546f-42d3-9e80-0c1d8969ae40",
+        "statusFinalText": "Submitted",
+        "currentTask": "Review and Approve Tender Details"
+      },
+      {
+        "id": "73c0e694-c4c8-4a17-ad0b-ad0b0c877f9c",
+        "refNumber": " REF2026-1246",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1246 - TC-01 Automated Draft Tender run-my2bytik - 90/10 Compulsory Hybrid",
+        "initiatedOn": "2026-12-25T03:48:40.49",
+        "workflowInstanceId": "73c0e694-c4c8-4a17-ad0b-ad0b0c877f9c",
+        "statusFinalText": "Submitted",
+        "currentTask": "Review and Approve Tender Details"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

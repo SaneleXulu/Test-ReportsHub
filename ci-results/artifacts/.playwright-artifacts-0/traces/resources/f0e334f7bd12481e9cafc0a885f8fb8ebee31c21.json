@@ -1,0 +1,142 @@
+{
+  "result": {
+    "totalCount": 220,
+    "items": [
+      {
+        "id": "6be6aed4-28fb-40a1-8cde-0f0eb553307e",
+        "refNumber": " REF2026-1291",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1291 - TC-01 Automated Draft Tender run-my8e5p9y - 90/10 Compulsory Hybrid",
+        "actionText": "Calculate Specific Goal Points",
+        "receivedOn": "2026-12-29T09:40:00.327",
+        "overdueDate": null,
+        "workflowInstanceId": "a4c3b9dc-b4ec-4e72-8df9-a63b7b2412b3",
+        "statusFinalText": "Evaluation In Progress",
+        "periodInPossession": "0 minute(s) ago"
+      },
+      {
+        "id": "f0aad831-adab-4b21-aaef-a557198d1046",
+        "refNumber": " REF2026-1284",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1284 - TC-01 Automated Draft Tender run-my825lz2 - 90/10 Compulsory Hybrid",
+        "actionText": "Upload Appointment letter",
+        "receivedOn": "2026-12-29T04:10:14.627",
+        "overdueDate": null,
+        "workflowInstanceId": "f9072a4d-8481-4cfb-b955-a9aebfa77430",
+        "statusFinalText": "Adjudicate In Progress",
+        "periodInPossession": "5 hour(s) ago"
+      },
+      {
+        "id": "9723ea55-d54d-4246-b61b-abf98e87850d",
+        "refNumber": " REF2026-1279",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1279 - TC-01 Automated Draft Tender run-my6v6r91 - 90/10 Compulsory Hybrid",
+        "actionText": "Upload Appointment letter",
+        "receivedOn": "2026-12-28T08:05:58.63",
+        "overdueDate": null,
+        "workflowInstanceId": "fd946705-d1d8-494d-ad8c-07a73decf64c",
+        "statusFinalText": "Adjudicate In Progress",
+        "periodInPossession": "1 day(s) ago"
+      },
+      {
+        "id": "bf562dc6-d606-4035-b030-8eb345238f38",
+        "refNumber": " REF2026-1275",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1275 - TC-01 Automated Draft Tender run-my6mkpvj - 90/10 Compulsory Hybrid",
+        "actionText": "Upload Appointment letter",
+        "receivedOn": "2026-12-28T04:04:50.33",
+        "overdueDate": null,
+        "workflowInstanceId": "acb7848c-a071-4551-a93b-2378464dfaa7",
+        "statusFinalText": "Adjudicate In Progress",
+        "periodInPossession": "1 day(s) ago"
+      },
+      {
+        "id": "52153b27-e3b6-4482-bec2-9a3c22bef30d",
+        "refNumber": " REF2026-1270",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1270 - TC-01 Automated Draft Tender run-my5esylf - 90/10 Compulsory Hybrid",
+        "actionText": "Upload Appointment letter",
+        "receivedOn": "2026-12-27T07:39:37.7",
+        "overdueDate": null,
+        "workflowInstanceId": "0988e179-d735-4203-8257-1574cf4556ab",
+        "statusFinalText": "Adjudicate In Progress",
+        "periodInPossession": "2 day(s) ago"
+      },
+      {
+        "id": "a8e388fe-e263-4c8b-bedd-d9ff16a6b162",
+        "refNumber": " REF2026-1265",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1265 - TC-01 Automated Draft Tender run-my5741ma - 90/10 Compulsory Hybrid",
+        "actionText": "Upload Appointment letter",
+        "receivedOn": "2026-12-27T04:04:16.16",
+        "overdueDate": null,
+        "workflowInstanceId": "5dcf2a21-619a-47e4-aba9-532e4c95dd06",
+        "statusFinalText": "Adjudicate In Progress",
+        "periodInPossession": "2 day(s) ago"
+      },
+      {
+        "id": "76b7eda0-fa99-4bbd-b359-3e3e510420eb",
+        "refNumber": " REF2026-1259",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1259 - TC-01 Automated Draft Tender run-my403oyu - 90/10 Compulsory Hybrid",
+        "actionText": "Upload Appointment letter",
+        "receivedOn": "2026-12-26T08:00:57.627",
+        "overdueDate": null,
+        "workflowInstanceId": "c9033024-aab6-49dc-b179-2c238676ebe7",
+        "statusFinalText": "Adjudicate In Progress",
+        "periodInPossession": "3 day(s) ago"
+      },
+      {
+        "id": "7868c6ab-4f31-4efc-b86c-c1115dee9960",
+        "refNumber": " REF2026-1254",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1254 - TC-01 Automated Draft Tender run-my3rqa2n - 90/10 Compulsory Hybrid",
+        "actionText": "Upload Appointment letter",
+        "receivedOn": "2026-12-26T04:07:04.173",
+        "overdueDate": null,
+        "workflowInstanceId": "8bde2bd7-217f-442b-b72b-ed90349ebebd",
+        "statusFinalText": "Adjudicate In Progress",
+        "periodInPossession": "3 day(s) ago"
+      },
+      {
+        "id": "a48f98b3-7e65-49a5-b158-04b69d7a0bb0",
+        "refNumber": " REF2026-1240",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1240 - TC-01 Automated Draft Tender run-my162oeh - 90/10 Compulsory Hybrid",
+        "actionText": "Upload Appointment letter",
+        "receivedOn": "2026-12-24T08:24:57.71",
+        "overdueDate": null,
+        "workflowInstanceId": "aa7439bb-a97a-44af-9253-24c0e7ea32e5",
+        "statusFinalText": "Adjudicate In Progress",
+        "periodInPossession": "5 day(s) ago"
+      },
+      {
+        "id": "a7d3de6f-c091-4e57-891f-1b0e2c94e26e",
+        "refNumber": " REF2026-1236",
+        "initiator": "Maand-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1236 - TC-01 Automated Draft Tender run-my0wnpeq - 90/10 Compulsory Hybrid",
+        "actionText": "Publish Tender",
+        "receivedOn": "2026-12-24T03:52:13.743",
+        "overdueDate": null,
+        "workflowInstanceId": "9fb7147d-d4d0-49d0-ab21-ff1f80cb0a1c",
+        "statusFinalText": "Approved",
+        "periodInPossession": "5 day(s) ago"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

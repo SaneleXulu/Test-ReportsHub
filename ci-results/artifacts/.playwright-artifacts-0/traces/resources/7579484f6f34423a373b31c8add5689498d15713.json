@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "6dc3706d-3cc4-4afe-bc70-dd92d9030b7d",
+    "comments": null,
+    "complianceChecklist": null,
+    "complianceStatus": null,
+    "supplier": "b1ebcdf3-20a8-4ae2-96a0-d7bbea155c00"
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

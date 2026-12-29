@@ -1,0 +1,16 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "9efade3a-30c7-444f-b37b-260ff432f367",
+        "_displayName": "Maand-awe Mamathuntsha"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

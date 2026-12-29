@@ -1,0 +1,16 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "6a099fa8-e461-4009-bdd2-e18c86a3d30f",
+        "fullName": "Nelly Tears"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

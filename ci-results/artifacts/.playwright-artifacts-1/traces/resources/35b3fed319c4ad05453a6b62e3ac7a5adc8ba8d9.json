@@ -1,1 +1,0 @@
-{"result":null,"targetUrl":null,"success":false,"error":{"code":0,"message":"Your request is not valid!","details":"The following errors were detected during validation.\n - The value '' is invalid.\n","validationErrors":[{"message":"The value '' is invalid.","members":["tenderEvaluationId"]}]},"unAuthorizedRequest":false,"__abp":true}

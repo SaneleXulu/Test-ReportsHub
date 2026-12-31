@@ -23,9 +23,9 @@
   "kpis": {
     "totalPlans": 15,
     "totalRuns": 175,
-    "last7Runs": 10,
+    "last7Runs": 9,
     "last7Pass": 4,
-    "last7PassPct": 40,
+    "last7PassPct": 44,
     "failingFlows": 3,
     "passingFlows": 19,
     "partialFlows": 1,
@@ -3258,7 +3258,7 @@
           "badges": [
             {
               "kind": "updated",
-              "text": "UPDATED · spec edited after last run"
+              "text": "UPDATED · plan edited after last run"
             }
           ],
           "rowStatus": "passing",
@@ -3341,7 +3341,7 @@
           "badges": [
             {
               "kind": "updated",
-              "text": "UPDATED · plan edited after last run"
+              "text": "UPDATED · spec edited after last run"
             }
           ],
           "rowStatus": "passing",
@@ -5394,5 +5394,5 @@
       ]
     }
   ],
-  "generated": "2026-12-30T06:42:41.426Z"
+  "generated": "2026-12-31T06:48:35.384Z"
 }

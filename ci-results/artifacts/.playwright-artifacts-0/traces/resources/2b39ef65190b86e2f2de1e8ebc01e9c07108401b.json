@@ -1,0 +1,47 @@
+{
+  "result": {
+    "totalCount": 5,
+    "items": [
+      {
+        "id": "2bc65d5a-511b-4f9c-b6f8-036ef06ff093",
+        "name": "Test ",
+        "description": "Yest",
+        "isMandatory": true,
+        "attachment": null
+      },
+      {
+        "id": "dee5f3a9-f901-48f7-9b37-39f94cf2c071",
+        "name": "Test DOC",
+        "description": null,
+        "isMandatory": false,
+        "attachment": null
+      },
+      {
+        "id": "3180ac08-d3d9-454e-b0b5-48632c99dc80",
+        "name": "Cert",
+        "description": "Cert",
+        "isMandatory": false,
+        "attachment": null
+      },
+      {
+        "id": "9fd7ef82-8f0a-407e-b98c-73b83171f526",
+        "name": "TAX Clearance Cert",
+        "description": null,
+        "isMandatory": true,
+        "attachment": null
+      },
+      {
+        "id": "2e9a8226-414d-41b4-bb73-d7bc6c5f119a",
+        "name": "RFQ Document",
+        "description": "Document",
+        "isMandatory": true,
+        "attachment": null
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

@@ -1,12 +1,12 @@
 {
   "totalPlans": 3,
-  "totalRuns": 116,
+  "totalRuns": 117,
   "last7Runs": 7,
   "last7Pass": 0,
   "last7PassPct": 0,
   "failingFlows": 1,
   "lastRun": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "result": "FAILED",
     "plan": "test-plans/BAS/register-and-upload-invoice.md"
   }

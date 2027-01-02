@@ -18,491 +18,493 @@ Test timeout of 180000ms exceeded.
 ```
 Error: locator.click: Test timeout of 180000ms exceeded.
 Call log:
-  - waiting for locator('.ant-picker-dropdown:not(.ant-picker-dropdown-hidden)').last().locator('td[title="2027-01-04"]')
+  - waiting for locator('.ant-picker-dropdown:not(.ant-picker-dropdown-hidden)').last().locator('td[title="2027-01-06"]')
 
 ```
 
 # Page snapshot
 
 ```yaml
-- generic [ref=f1e1]:
-  - generic [ref=f1e4]:
-    - complementary [ref=f1e5]:
-      - menu [ref=f1e9]:
-        - menuitem "menu-unfold SupplyChain Management" [ref=f1e10] [cursor=pointer]:
-          - img "menu-unfold" [ref=f1e11]
-          - generic [ref=f1e14]: SupplyChain Management
-        - menuitem "container Bid Management" [ref=f1e15] [cursor=pointer]:
-          - img "container" [ref=f1e16]
-          - generic [ref=f1e19]: Bid Management
-        - menuitem "file-text Contract Management" [ref=f1e20] [cursor=pointer]:
-          - img "file-text" [ref=f1e21]
-          - generic [ref=f1e24]: Contract Management
-        - menuitem "account-book Requisition" [ref=f1e25] [cursor=pointer]:
-          - img "account-book" [ref=f1e26]
-          - generic [ref=f1e29]: Requisition
-        - menuitem "apartment Workflows" [ref=f1e30] [cursor=pointer]:
-          - img "apartment" [ref=f1e31]
-          - generic [ref=f1e34]: Workflows
-        - menuitem "setting Configurations" [ref=f1e35] [cursor=pointer]:
-          - img "setting" [ref=f1e36]
-          - generic [ref=f1e39]: Configurations
-        - menuitem "tool Administration" [ref=f1e40] [cursor=pointer]:
-          - img "tool" [ref=f1e41]
-          - generic [ref=f1e44]: Administration
-      - img "menu-unfold" [ref=f1e47] [cursor=pointer]
-    - generic [ref=f1e50]:
-      - banner [ref=f1e51]:
-        - generic [ref=f1e57]:
-          - generic [ref=f1e59]:
-            - button [ref=f1e60] [cursor=pointer]:
-              - img "edit" [ref=f1e61]
-            - paragraph [ref=f1e64] [cursor=pointer]: Shesha/header v9
-            - generic [ref=f1e65]:
-              - generic [ref=f1e66]: Live
-              - img "close" [ref=f1e67] [cursor=pointer]
-          - generic [ref=f1e78]:
-            - link [ref=f1e84] [cursor=pointer]:
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - complementary [ref=e5]:
+      - menu [ref=e9]:
+        - menuitem "menu-unfold SupplyChain Management" [ref=e10] [cursor=pointer]:
+          - img "menu-unfold" [ref=e11]
+          - generic [ref=e14]: SupplyChain Management
+        - menuitem "container Bid Management" [ref=e15] [cursor=pointer]:
+          - img "container" [ref=e16]
+          - generic [ref=e19]: Bid Management
+        - menuitem "file-text Contract Management" [ref=e20] [cursor=pointer]:
+          - img "file-text" [ref=e21]
+          - generic [ref=e24]: Contract Management
+        - menuitem "account-book Requisition" [ref=e25] [cursor=pointer]:
+          - img "account-book" [ref=e26]
+          - generic [ref=e29]: Requisition
+        - menuitem "apartment Workflows" [ref=e30] [cursor=pointer]:
+          - img "apartment" [ref=e31]
+          - generic [ref=e34]: Workflows
+        - menuitem "setting Configurations" [ref=e35] [cursor=pointer]:
+          - img "setting" [ref=e36]
+          - generic [ref=e39]: Configurations
+        - menuitem "tool Administration" [ref=e40] [cursor=pointer]:
+          - img "tool" [ref=e41]
+          - generic [ref=e44]: Administration
+      - img "menu-unfold" [ref=e47] [cursor=pointer]
+    - generic [ref=e50]:
+      - banner [ref=e51]:
+        - generic [ref=e57]:
+          - generic [ref=e59]:
+            - button [ref=e60] [cursor=pointer]:
+              - img "edit" [ref=e61]
+            - paragraph [ref=e64] [cursor=pointer]: Shesha/header v9
+            - generic [ref=e65]:
+              - generic [ref=e66]: Live
+              - img "close" [ref=e67] [cursor=pointer]
+          - generic [ref=e78]:
+            - link [ref=e84] [cursor=pointer]:
               - /url: /
-            - generic [ref=f1e96]:
-              - generic [ref=f1e97]:
-                - generic [ref=f1e99]:
-                  - generic [ref=f1e100]: Live Mode
-                  - switch "Switch to Edit mode" [ref=f1e102] [cursor=pointer]
-                - generic "Click to change view mode" [ref=f1e106] [cursor=pointer]:
-                  - img "block" [ref=f1e107]
-                  - generic [ref=f1e110]: Latest
-              - generic [ref=f1e112]:
-                - generic [ref=f1e113] [cursor=pointer]:
+            - generic [ref=e96]:
+              - generic [ref=e97]:
+                - generic [ref=e99]:
+                  - generic [ref=e100]: Live Mode
+                  - switch "Switch to Edit mode" [ref=e102] [cursor=pointer]
+                - generic "Click to change view mode" [ref=e106] [cursor=pointer]:
+                  - img "block" [ref=e107]
+                  - generic [ref=e110]: Latest
+              - generic [ref=e112]:
+                - generic [ref=e113] [cursor=pointer]:
                   - text: Maand-awe Mamathuntsha
-                  - img "down" [ref=f1e114]
-                - img "user" [ref=f1e118]
-      - main [ref=f1e121]:
-        - generic [ref=f1e126]:
-          - generic [ref=f1e127]:
-            - generic [ref=f1e130]:
-              - heading [level=4] [ref=f1e132]:
-                - strong [ref=f1e133]: "Capture Tender Details:"
-              - generic [ref=f1e134]: Draft
-            - generic [ref=f1e138]:
-              - generic [ref=f1e139]: "Ref No: REF2027-0805"
-              - generic [ref=f1e140]: "Created by: Maand-awe Mamathuntsha in 2 hours"
-          - generic [ref=f1e144]:
-            - generic [ref=f1e146]:
-              - button [ref=f1e147] [cursor=pointer]:
-                - img "edit" [ref=f1e148]
-              - paragraph [ref=f1e151] [cursor=pointer]: Shesha.SupplyChainManagement/capture-tender-details v49
-              - generic [ref=f1e152]:
-                - generic [ref=f1e153]: Live
-                - img "close" [ref=f1e154] [cursor=pointer]
-            - generic [ref=f1e167]:
-              - generic [ref=f1e168]:
-                - generic [ref=f1e169]:
-                  - generic [ref=f1e171]:
-                    - generic [ref=f1e172]: "1"
-                    - generic [ref=f1e173]: Tender Details
-                  - generic [ref=f1e176]:
-                    - generic [ref=f1e177]: "2"
-                    - generic [ref=f1e178]: Tender Documents
-                  - generic [ref=f1e181]:
-                    - generic [ref=f1e182]: "3"
-                    - generic [ref=f1e183]: Response Documents
-                  - generic [ref=f1e186]:
-                    - generic [ref=f1e187]: "4"
-                    - generic [ref=f1e188]: Technical Evaluation
-                  - generic [ref=f1e191]:
-                    - generic [ref=f1e192]: "5"
-                    - generic [ref=f1e193]: Summary
-                - generic [ref=f1e198]:
-                  - generic [ref=f1e203]:
-                    - generic [ref=f1e204]:
-                      - img "right" [ref=f1e206] [cursor=pointer]
-                      - generic [ref=f1e209]: Tender Information
-                    - generic [ref=f1e217]:
-                      - generic [ref=f1e219]:
-                        - generic "Tender Number" [ref=f1e221]:
+                  - img "down" [ref=e114]
+                - img "user" [ref=e118]
+      - main [ref=e121]:
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - generic [ref=e130]:
+              - heading [level=4] [ref=e132]:
+                - strong [ref=e133]: "Capture Tender Details:"
+              - generic [ref=e134]: Draft
+            - generic [ref=e138]:
+              - generic [ref=e139]: "Ref No: REF2027-0811"
+              - generic [ref=e140]: "Created by: Maand-awe Mamathuntsha in 2 hours"
+          - generic [ref=e144]:
+            - generic [ref=e146]:
+              - button [ref=e147] [cursor=pointer]:
+                - img "edit" [ref=e148]
+              - paragraph [ref=e151] [cursor=pointer]: Shesha.SupplyChainManagement/capture-tender-details v49
+              - generic [ref=e152]:
+                - generic [ref=e153]: Live
+                - img "close" [ref=e154] [cursor=pointer]
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - generic [ref=e169]:
+                  - generic [ref=e171]:
+                    - generic [ref=e172]: "1"
+                    - generic [ref=e173]: Tender Details
+                  - generic [ref=e176]:
+                    - generic [ref=e177]: "2"
+                    - generic [ref=e178]: Tender Documents
+                  - generic [ref=e181]:
+                    - generic [ref=e182]: "3"
+                    - generic [ref=e183]: Response Documents
+                  - generic [ref=e186]:
+                    - generic [ref=e187]: "4"
+                    - generic [ref=e188]: Technical Evaluation
+                  - generic [ref=e191]:
+                    - generic [ref=e192]: "5"
+                    - generic [ref=e193]: Summary
+                - generic [ref=e198]:
+                  - generic [ref=e203]:
+                    - generic [ref=e204]:
+                      - img "right" [ref=e206] [cursor=pointer]
+                      - generic [ref=e209]: Tender Information
+                    - generic [ref=e217]:
+                      - generic [ref=e219]:
+                        - generic "Tender Number" [ref=e221]:
                           - text: Tender Number
-                          - generic [ref=f1e222]: "*"
-                        - generic [ref=f1e223]: REF2027-0805
-                      - generic [ref=f1e227]:
-                        - generic "Tender Name" [ref=f1e229]:
+                          - generic [ref=e222]: "*"
+                        - generic [ref=e223]: REF2027-0811
+                      - generic [ref=e227]:
+                        - generic "Tender Name" [ref=e229]:
                           - text: Tender Name
-                          - generic [ref=f1e230]: "*"
-                        - textbox [ref=f1e235]: TC-01 Automated Draft Tender run-mycn2jof - 90/10 Compulsory Hybrid
-                      - generic [ref=f1e237]:
-                        - generic "Description" [ref=f1e239]:
+                          - generic [ref=e230]: "*"
+                        - textbox [ref=e235]: TC-01 Automated Draft Tender run-mye1nr7x - 90/10 Compulsory Hybrid
+                      - generic [ref=e237]:
+                        - generic "Description" [ref=e239]:
                           - text: Description
-                          - generic [ref=f1e240]: "*"
-                        - textbox [ref=f1e244]: Automated TC-01 draft tender created via Playwright on the QA site.
-                      - generic [ref=f1e246]:
-                        - generic "Evaluation Criteria" [ref=f1e248]
-                        - generic [ref=f1e253]:
-                          - generic [ref=f1e255] [cursor=pointer]:
-                            - radio "90/10" [checked] [ref=f1e257]
-                            - generic [ref=f1e259]: 90/10
-                          - generic [ref=f1e261] [cursor=pointer]:
-                            - radio "80/20" [ref=f1e263]
-                            - generic [ref=f1e265]: 80/20
-                      - generic [ref=f1e267]:
-                        - generic "Is On Procurement Plan" [ref=f1e269]
-                        - checkbox [ref=f1e275] [cursor=pointer]
-                      - generic [ref=f1e278]:
-                        - generic "Procurement plan" [ref=f1e280]
-                        - button "upload (press to upload)" [ref=f1e288] [cursor=pointer]:
-                          - img "upload" [ref=f1e290]
-                          - generic [ref=f1e293]: (press to upload)
-                  - generic [ref=f1e300]:
-                    - generic [ref=f1e301]:
-                      - img "right" [ref=f1e303] [cursor=pointer]
-                      - generic [ref=f1e306]: Tender Publication
-                    - generic [ref=f1e311]:
-                      - generic [ref=f1e314]:
-                        - heading "Briefing Session" [level=5] [ref=f1e320]
-                        - generic [ref=f1e322]:
-                          - generic [ref=f1e324]:
-                            - generic "Briefing Session Requirement" [ref=f1e326]
-                            - generic [ref=f1e331]:
-                              - generic [ref=f1e333] [cursor=pointer]:
-                                - radio "Not Required" [ref=f1e335]
-                                - generic [ref=f1e337]: Not Required
-                              - generic [ref=f1e339] [cursor=pointer]:
-                                - radio "Compulsory" [checked] [ref=f1e341]
-                                - generic [ref=f1e343]: Compulsory
-                              - generic [ref=f1e345] [cursor=pointer]:
-                                - radio "Non Compulsory" [ref=f1e347]
-                                - generic [ref=f1e349]: Non Compulsory
-                          - generic [ref=f1e351]:
-                            - generic "Briefing Session Start Time" [ref=f1e353]:
+                          - generic [ref=e240]: "*"
+                        - textbox [ref=e244]: Automated TC-01 draft tender created via Playwright on the QA site.
+                      - generic [ref=e246]:
+                        - generic "Evaluation Criteria" [ref=e248]
+                        - generic [ref=e253]:
+                          - generic [ref=e255] [cursor=pointer]:
+                            - radio "90/10" [checked] [ref=e257]
+                            - generic [ref=e259]: 90/10
+                          - generic [ref=e261] [cursor=pointer]:
+                            - radio "80/20" [ref=e263]
+                            - generic [ref=e265]: 80/20
+                      - generic [ref=e267]:
+                        - generic "Is On Procurement Plan" [ref=e269]
+                        - checkbox [ref=e275] [cursor=pointer]
+                      - generic [ref=e278]:
+                        - generic "Procurement plan" [ref=e280]
+                        - button "upload (press to upload)" [ref=e288] [cursor=pointer]:
+                          - img "upload" [ref=e290]
+                          - generic [ref=e293]: (press to upload)
+                  - generic [ref=e300]:
+                    - generic [ref=e301]:
+                      - img "right" [ref=e303] [cursor=pointer]
+                      - generic [ref=e306]: Tender Publication
+                    - generic [ref=e311]:
+                      - generic [ref=e314]:
+                        - heading "Briefing Session" [level=5] [ref=e320]
+                        - generic [ref=e322]:
+                          - generic [ref=e324]:
+                            - generic "Briefing Session Requirement" [ref=e326]
+                            - generic [ref=e331]:
+                              - generic [ref=e333] [cursor=pointer]:
+                                - radio "Not Required" [ref=e335]
+                                - generic [ref=e337]: Not Required
+                              - generic [ref=e339] [cursor=pointer]:
+                                - radio "Compulsory" [checked] [ref=e341]
+                                - generic [ref=e343]: Compulsory
+                              - generic [ref=e345] [cursor=pointer]:
+                                - radio "Non Compulsory" [ref=e347]
+                                - generic [ref=e349]: Non Compulsory
+                          - generic [ref=e351]:
+                            - generic "Briefing Session Start Time" [ref=e353]:
                               - text: Briefing Session Start Time
-                              - generic [ref=f1e354]: "*"
-                            - generic [ref=f1e359]:
-                              - textbox [ref=f1e360]
+                              - generic [ref=e354]: "*"
+                            - generic [ref=e359]:
+                              - textbox [ref=e360]: 05/01/2027 10:00
                               - generic:
                                 - img "calendar"
-                          - generic [ref=f1e362]:
-                            - generic "Briefing Method" [ref=f1e364]:
+                              - button [ref=e361] [cursor=pointer]:
+                                - img "close-circle" [ref=e362]
+                          - generic [ref=e366]:
+                            - generic "Briefing Method" [ref=e368]:
                               - text: Briefing Method
-                              - generic [ref=f1e365]: "*"
-                            - generic [ref=f1e370]:
-                              - generic [ref=f1e372] [cursor=pointer]:
-                                - radio "Online" [ref=f1e374]
-                                - generic [ref=f1e376]: Online
-                              - generic [ref=f1e378] [cursor=pointer]:
-                                - radio "Physical" [ref=f1e380]
-                                - generic [ref=f1e382]: Physical
-                              - generic [ref=f1e384] [cursor=pointer]:
-                                - radio "Hybrid" [checked] [ref=f1e386]
-                                - generic [ref=f1e388]: Hybrid
-                          - generic [ref=f1e390]:
-                            - generic "Meeting link" [ref=f1e392]:
+                              - generic [ref=e369]: "*"
+                            - generic [ref=e374]:
+                              - generic [ref=e376] [cursor=pointer]:
+                                - radio "Online" [ref=e378]
+                                - generic [ref=e380]: Online
+                              - generic [ref=e382] [cursor=pointer]:
+                                - radio "Physical" [ref=e384]
+                                - generic [ref=e386]: Physical
+                              - generic [ref=e388] [cursor=pointer]:
+                                - radio "Hybrid" [checked] [ref=e390]
+                                - generic [ref=e392]: Hybrid
+                          - generic [ref=e394]:
+                            - generic "Meeting link" [ref=e396]:
                               - text: Meeting link
-                              - generic [ref=f1e393]: "*"
-                            - textbox [ref=f1e398]: https://teams.microsoft.com/l/meetup-join/tc02-automated
-                          - generic [ref=f1e400]:
-                            - generic "Briefing Session Venue" [ref=f1e402]:
+                              - generic [ref=e397]: "*"
+                            - textbox [ref=e402]: https://teams.microsoft.com/l/meetup-join/tc02-automated
+                          - generic [ref=e404]:
+                            - generic "Briefing Session Venue" [ref=e406]:
                               - text: Briefing Session Venue
-                              - generic [ref=f1e403]: "*"
-                            - textbox [ref=f1e408]: Boardroom A, Head Office
-                      - generic [ref=f1e411]:
-                        - heading "Publication Dates" [level=5] [ref=f1e417]
-                        - generic [ref=f1e419]:
-                          - generic [ref=f1e421]:
-                            - generic "Bid publication Date" [ref=f1e423]:
+                              - generic [ref=e407]: "*"
+                            - textbox [ref=e412]: Boardroom A, Head Office
+                      - generic [ref=e415]:
+                        - heading "Publication Dates" [level=5] [ref=e421]
+                        - generic [ref=e423]:
+                          - generic [ref=e425]:
+                            - generic "Bid publication Date" [ref=e427]:
                               - text: Bid publication Date
-                              - generic [ref=f1e424]: "*"
-                            - generic [ref=f1e429]:
-                              - textbox [ref=f1e430]
+                              - generic [ref=e428]: "*"
+                            - generic [ref=e433]:
+                              - textbox [ref=e434]
                               - generic:
                                 - img "calendar"
-                          - generic [ref=f1e432]:
-                            - generic "Bid closing Date" [ref=f1e434]:
+                          - generic [ref=e436]:
+                            - generic "Bid closing Date" [ref=e438]:
                               - text: Bid closing Date
-                              - generic [ref=f1e435]: "*"
-                            - generic [ref=f1e440]:
-                              - textbox [ref=f1e441]
+                              - generic [ref=e439]: "*"
+                            - generic [ref=e444]:
+                              - textbox [ref=e445]
                               - generic:
                                 - img "calendar"
-                      - generic [ref=f1e444]:
-                        - heading "Contact Details" [level=5] [ref=f1e450]
-                        - generic [ref=f1e452]:
-                          - generic [ref=f1e454]:
-                            - generic "Contact person name" [ref=f1e456]:
+                      - generic [ref=e448]:
+                        - heading "Contact Details" [level=5] [ref=e454]
+                        - generic [ref=e456]:
+                          - generic [ref=e458]:
+                            - generic "Contact person name" [ref=e460]:
                               - text: Contact person name
-                              - generic [ref=f1e457]: "*"
-                            - textbox [ref=f1e462]: Maanda Mamathuntsha
-                          - generic [ref=f1e464]:
-                            - generic "Telephone" [ref=f1e466]:
+                              - generic [ref=e461]: "*"
+                            - textbox [ref=e466]: Maanda Mamathuntsha
+                          - generic [ref=e468]:
+                            - generic "Telephone" [ref=e470]:
                               - text: Telephone
-                              - generic [ref=f1e467]: "*"
-                            - textbox [ref=f1e472]: "0123456789"
-                          - generic [ref=f1e474]:
-                            - generic "Email" [ref=f1e476]:
+                              - generic [ref=e471]: "*"
+                            - textbox [ref=e476]: "0123456789"
+                          - generic [ref=e478]:
+                            - generic "Email" [ref=e480]:
                               - text: Email
-                              - generic [ref=f1e477]: "*"
-                            - textbox [ref=f1e482]: maanda.test@example.com
-                  - generic [ref=f1e487]:
-                    - generic [ref=f1e488]:
-                      - img "right" [ref=f1e490] [cursor=pointer]
-                      - generic [ref=f1e493]: Supporting Documents
-                    - generic [ref=f1e497]:
-                      - alert [ref=f1e498]:
-                        - img "info-circle" [ref=f1e499]
-                        - generic [ref=f1e502]: Attach all documents demonstrating that all necessary processes were followed and approvals granted.
-                        - button [ref=f1e505] [cursor=pointer]:
-                          - img "close" [ref=f1e506]
-                      - generic [ref=f1e512]:
-                        - generic "Supporting documents" [ref=f1e514]
-                        - button "upload (press to upload)" [ref=f1e522] [cursor=pointer]:
-                          - img "upload" [ref=f1e524]
-                          - generic [ref=f1e527]: (press to upload)
-              - generic [ref=f1e529]:
-                - button "Close" [ref=f1e530] [cursor=pointer]
-                - button "Next" [disabled] [ref=f1e532]
-  - alert [ref=f1e533]
-  - generic [ref=f1e536]:
-    - generic [ref=f1e538]:
-      - generic [ref=f1e539]:
-        - generic [ref=f1e540]:
-          - button [ref=f1e541] [cursor=pointer]
-          - button [ref=f1e543] [cursor=pointer]
-          - generic [ref=f1e545]:
-            - button "Jan" [ref=f1e546] [cursor=pointer]
-            - button "2029" [ref=f1e547] [cursor=pointer]
-          - button [active] [ref=f1e548] [cursor=pointer]
-          - button [ref=f1e550] [cursor=pointer]
-        - table [ref=f1e553]:
-          - rowgroup [ref=f1e554]:
-            - row [ref=f1e555]:
-              - columnheader "Su" [ref=f1e556]
-              - columnheader "Mo" [ref=f1e557]
-              - columnheader "Tu" [ref=f1e558]
-              - columnheader "We" [ref=f1e559]
-              - columnheader "Th" [ref=f1e560]
-              - columnheader "Fr" [ref=f1e561]
-              - columnheader "Sa" [ref=f1e562]
-          - rowgroup [ref=f1e563]:
-            - row [ref=f1e564]:
-              - cell "31" [ref=f1e565] [cursor=pointer]
-              - cell "1" [ref=f1e567] [cursor=pointer]
-              - cell "2" [ref=f1e569] [cursor=pointer]
-              - cell "3" [ref=f1e571] [cursor=pointer]
-              - cell "4" [ref=f1e573] [cursor=pointer]
-              - cell "5" [ref=f1e575] [cursor=pointer]
-              - cell "6" [ref=f1e577] [cursor=pointer]
-            - row [ref=f1e579]:
-              - cell "7" [ref=f1e580] [cursor=pointer]
-              - cell "8" [ref=f1e582] [cursor=pointer]
-              - cell "9" [ref=f1e584] [cursor=pointer]
-              - cell "10" [ref=f1e586] [cursor=pointer]
-              - cell "11" [ref=f1e588] [cursor=pointer]
-              - cell "12" [ref=f1e590] [cursor=pointer]
-              - cell "13" [ref=f1e592] [cursor=pointer]
-            - row [ref=f1e594]:
-              - cell "14" [ref=f1e595] [cursor=pointer]
-              - cell "15" [ref=f1e597] [cursor=pointer]
-              - cell "16" [ref=f1e599] [cursor=pointer]
-              - cell "17" [ref=f1e601] [cursor=pointer]
-              - cell "18" [ref=f1e603] [cursor=pointer]
-              - cell "19" [ref=f1e605] [cursor=pointer]
-              - cell "20" [ref=f1e607] [cursor=pointer]
-            - row [ref=f1e609]:
-              - cell "21" [ref=f1e610] [cursor=pointer]
-              - cell "22" [ref=f1e612] [cursor=pointer]
-              - cell "23" [ref=f1e614] [cursor=pointer]
-              - cell "24" [ref=f1e616] [cursor=pointer]
-              - cell "25" [ref=f1e618] [cursor=pointer]
-              - cell "26" [ref=f1e620] [cursor=pointer]
-              - cell "27" [ref=f1e622] [cursor=pointer]
-            - row [ref=f1e624]:
-              - cell "28" [ref=f1e625] [cursor=pointer]
-              - cell "29" [ref=f1e627] [cursor=pointer]
-              - cell "30" [ref=f1e629] [cursor=pointer]
-              - cell "31" [ref=f1e631] [cursor=pointer]
-              - cell "1" [ref=f1e633] [cursor=pointer]
-              - cell "2" [ref=f1e635] [cursor=pointer]
-              - cell "3" [ref=f1e637] [cursor=pointer]
-            - row [ref=f1e639]:
-              - cell "4" [ref=f1e640] [cursor=pointer]
-              - cell "5" [ref=f1e642] [cursor=pointer]
-              - cell "6" [ref=f1e644] [cursor=pointer]
-              - cell "7" [ref=f1e646] [cursor=pointer]
-              - cell "8" [ref=f1e648] [cursor=pointer]
-              - cell "9" [ref=f1e650] [cursor=pointer]
-              - cell "10" [ref=f1e652] [cursor=pointer]
-      - generic [ref=f1e657]:
-        - list [ref=f1e658]:
-          - listitem [ref=f1e659]:
-            - generic [ref=f1e660] [cursor=pointer]: "00"
-          - listitem [ref=f1e661]:
-            - generic [ref=f1e662] [cursor=pointer]: "01"
-          - listitem [ref=f1e663]:
-            - generic [ref=f1e664] [cursor=pointer]: "02"
-          - listitem [ref=f1e665]:
-            - generic [ref=f1e666] [cursor=pointer]: "03"
-          - listitem [ref=f1e667]:
-            - generic [ref=f1e668] [cursor=pointer]: "04"
-          - listitem [ref=f1e669]:
-            - generic [ref=f1e670] [cursor=pointer]: "05"
-          - listitem [ref=f1e671]:
-            - generic [ref=f1e672] [cursor=pointer]: "06"
-          - listitem [ref=f1e673]:
-            - generic [ref=f1e674] [cursor=pointer]: "07"
-          - listitem [ref=f1e675]:
-            - generic [ref=f1e676] [cursor=pointer]: "08"
-          - listitem [ref=f1e677]:
-            - generic [ref=f1e678] [cursor=pointer]: "09"
-          - listitem [ref=f1e679]:
-            - generic [ref=f1e680] [cursor=pointer]: "10"
-          - listitem [ref=f1e681]:
-            - generic [ref=f1e682] [cursor=pointer]: "11"
-          - listitem [ref=f1e683]:
-            - generic [ref=f1e684] [cursor=pointer]: "12"
-          - listitem [ref=f1e685]:
-            - generic [ref=f1e686] [cursor=pointer]: "13"
-          - listitem [ref=f1e687]:
-            - generic [ref=f1e688] [cursor=pointer]: "14"
-          - listitem [ref=f1e689]:
-            - generic [ref=f1e690] [cursor=pointer]: "15"
-          - listitem [ref=f1e691]:
-            - generic [ref=f1e692] [cursor=pointer]: "16"
-          - listitem [ref=f1e693]:
-            - generic [ref=f1e694] [cursor=pointer]: "17"
-          - listitem [ref=f1e695]:
-            - generic [ref=f1e696] [cursor=pointer]: "18"
-          - listitem [ref=f1e697]:
-            - generic [ref=f1e698] [cursor=pointer]: "19"
-          - listitem [ref=f1e699]:
-            - generic [ref=f1e700] [cursor=pointer]: "20"
-          - listitem [ref=f1e701]:
-            - generic [ref=f1e702] [cursor=pointer]: "21"
-          - listitem [ref=f1e703]:
-            - generic [ref=f1e704] [cursor=pointer]: "22"
-          - listitem [ref=f1e705]:
-            - generic [ref=f1e706] [cursor=pointer]: "23"
-        - list [ref=f1e707]:
-          - listitem [ref=f1e708]:
-            - generic [ref=f1e709] [cursor=pointer]: "00"
-          - listitem [ref=f1e710]:
-            - generic [ref=f1e711] [cursor=pointer]: "01"
-          - listitem [ref=f1e712]:
-            - generic [ref=f1e713] [cursor=pointer]: "02"
-          - listitem [ref=f1e714]:
-            - generic [ref=f1e715] [cursor=pointer]: "03"
-          - listitem [ref=f1e716]:
-            - generic [ref=f1e717] [cursor=pointer]: "04"
-          - listitem [ref=f1e718]:
-            - generic [ref=f1e719] [cursor=pointer]: "05"
-          - listitem [ref=f1e720]:
-            - generic [ref=f1e721] [cursor=pointer]: "06"
-          - listitem [ref=f1e722]:
-            - generic [ref=f1e723] [cursor=pointer]: "07"
-          - listitem [ref=f1e724]:
-            - generic [ref=f1e725] [cursor=pointer]: "08"
-          - listitem [ref=f1e726]:
-            - generic [ref=f1e727] [cursor=pointer]: "09"
-          - listitem [ref=f1e728]:
-            - generic [ref=f1e729] [cursor=pointer]: "10"
-          - listitem [ref=f1e730]:
-            - generic [ref=f1e731] [cursor=pointer]: "11"
-          - listitem [ref=f1e732]:
-            - generic [ref=f1e733] [cursor=pointer]: "12"
-          - listitem [ref=f1e734]:
-            - generic [ref=f1e735] [cursor=pointer]: "13"
-          - listitem [ref=f1e736]:
-            - generic [ref=f1e737] [cursor=pointer]: "14"
-          - listitem [ref=f1e738]:
-            - generic [ref=f1e739] [cursor=pointer]: "15"
-          - listitem [ref=f1e740]:
-            - generic [ref=f1e741] [cursor=pointer]: "16"
-          - listitem [ref=f1e742]:
-            - generic [ref=f1e743] [cursor=pointer]: "17"
-          - listitem [ref=f1e744]:
-            - generic [ref=f1e745] [cursor=pointer]: "18"
-          - listitem [ref=f1e746]:
-            - generic [ref=f1e747] [cursor=pointer]: "19"
-          - listitem [ref=f1e748]:
-            - generic [ref=f1e749] [cursor=pointer]: "20"
-          - listitem [ref=f1e750]:
-            - generic [ref=f1e751] [cursor=pointer]: "21"
-          - listitem [ref=f1e752]:
-            - generic [ref=f1e753] [cursor=pointer]: "22"
-          - listitem [ref=f1e754]:
-            - generic [ref=f1e755] [cursor=pointer]: "23"
-          - listitem [ref=f1e756]:
-            - generic [ref=f1e757] [cursor=pointer]: "24"
-          - listitem [ref=f1e758]:
-            - generic [ref=f1e759] [cursor=pointer]: "25"
-          - listitem [ref=f1e760]:
-            - generic [ref=f1e761] [cursor=pointer]: "26"
-          - listitem [ref=f1e762]:
-            - generic [ref=f1e763] [cursor=pointer]: "27"
-          - listitem [ref=f1e764]:
-            - generic [ref=f1e765] [cursor=pointer]: "28"
-          - listitem [ref=f1e766]:
-            - generic [ref=f1e767] [cursor=pointer]: "29"
-          - listitem [ref=f1e768]:
-            - generic [ref=f1e769] [cursor=pointer]: "30"
-          - listitem [ref=f1e770]:
-            - generic [ref=f1e771] [cursor=pointer]: "31"
-          - listitem [ref=f1e772]:
-            - generic [ref=f1e773] [cursor=pointer]: "32"
-          - listitem [ref=f1e774]:
-            - generic [ref=f1e775] [cursor=pointer]: "33"
-          - listitem [ref=f1e776]:
-            - generic [ref=f1e777] [cursor=pointer]: "34"
-          - listitem [ref=f1e778]:
-            - generic [ref=f1e779] [cursor=pointer]: "35"
-          - listitem [ref=f1e780]:
-            - generic [ref=f1e781] [cursor=pointer]: "36"
-          - listitem [ref=f1e782]:
-            - generic [ref=f1e783] [cursor=pointer]: "37"
-          - listitem [ref=f1e784]:
-            - generic [ref=f1e785] [cursor=pointer]: "38"
-          - listitem [ref=f1e786]:
-            - generic [ref=f1e787] [cursor=pointer]: "39"
-          - listitem [ref=f1e788]:
-            - generic [ref=f1e789] [cursor=pointer]: "40"
-          - listitem [ref=f1e790]:
-            - generic [ref=f1e791] [cursor=pointer]: "41"
-          - listitem [ref=f1e792]:
-            - generic [ref=f1e793] [cursor=pointer]: "42"
-          - listitem [ref=f1e794]:
-            - generic [ref=f1e795] [cursor=pointer]: "43"
-          - listitem [ref=f1e796]:
-            - generic [ref=f1e797] [cursor=pointer]: "44"
-          - listitem [ref=f1e798]:
-            - generic [ref=f1e799] [cursor=pointer]: "45"
-          - listitem [ref=f1e800]:
-            - generic [ref=f1e801] [cursor=pointer]: "46"
-          - listitem [ref=f1e802]:
-            - generic [ref=f1e803] [cursor=pointer]: "47"
-          - listitem [ref=f1e804]:
-            - generic [ref=f1e805] [cursor=pointer]: "48"
-          - listitem [ref=f1e806]:
-            - generic [ref=f1e807] [cursor=pointer]: "49"
-          - listitem [ref=f1e808]:
-            - generic [ref=f1e809] [cursor=pointer]: "50"
-          - listitem [ref=f1e810]:
-            - generic [ref=f1e811] [cursor=pointer]: "51"
-          - listitem [ref=f1e812]:
-            - generic [ref=f1e813] [cursor=pointer]: "52"
-          - listitem [ref=f1e814]:
-            - generic [ref=f1e815] [cursor=pointer]: "53"
-          - listitem [ref=f1e816]:
-            - generic [ref=f1e817] [cursor=pointer]: "54"
-          - listitem [ref=f1e818]:
-            - generic [ref=f1e819] [cursor=pointer]: "55"
-          - listitem [ref=f1e820]:
-            - generic [ref=f1e821] [cursor=pointer]: "56"
-          - listitem [ref=f1e822]:
-            - generic [ref=f1e823] [cursor=pointer]: "57"
-          - listitem [ref=f1e824]:
-            - generic [ref=f1e825] [cursor=pointer]: "58"
-          - listitem [ref=f1e826]:
-            - generic [ref=f1e827] [cursor=pointer]: "59"
-    - list [ref=f1e829]:
-      - listitem [ref=f1e830]:
-        - button "OK" [disabled] [ref=f1e831]
+                              - generic [ref=e481]: "*"
+                            - textbox [ref=e486]: maanda.test@example.com
+                  - generic [ref=e491]:
+                    - generic [ref=e492]:
+                      - img "right" [ref=e494] [cursor=pointer]
+                      - generic [ref=e497]: Supporting Documents
+                    - generic [ref=e501]:
+                      - alert [ref=e502]:
+                        - img "info-circle" [ref=e503]
+                        - generic [ref=e506]: Attach all documents demonstrating that all necessary processes were followed and approvals granted.
+                        - button [ref=e509] [cursor=pointer]:
+                          - img "close" [ref=e510]
+                      - generic [ref=e516]:
+                        - generic "Supporting documents" [ref=e518]
+                        - button "upload (press to upload)" [ref=e526] [cursor=pointer]:
+                          - img "upload" [ref=e528]
+                          - generic [ref=e531]: (press to upload)
+              - generic [ref=e533]:
+                - button "Close" [ref=e534] [cursor=pointer]
+                - button "Next" [disabled] [ref=e536]
+  - alert [ref=e537]
+  - generic [ref=e540]:
+    - generic [ref=e542]:
+      - generic [ref=e543]:
+        - generic [ref=e544]:
+          - button [ref=e545] [cursor=pointer]
+          - button [ref=e547] [cursor=pointer]
+          - generic [ref=e549]:
+            - button "Jan" [ref=e550] [cursor=pointer]
+            - button "2029" [ref=e551] [cursor=pointer]
+          - button [active] [ref=e552] [cursor=pointer]
+          - button [ref=e554] [cursor=pointer]
+        - table [ref=e557]:
+          - rowgroup [ref=e558]:
+            - row [ref=e559]:
+              - columnheader "Su" [ref=e560]
+              - columnheader "Mo" [ref=e561]
+              - columnheader "Tu" [ref=e562]
+              - columnheader "We" [ref=e563]
+              - columnheader "Th" [ref=e564]
+              - columnheader "Fr" [ref=e565]
+              - columnheader "Sa" [ref=e566]
+          - rowgroup [ref=e567]:
+            - row [ref=e568]:
+              - cell "31" [ref=e569] [cursor=pointer]
+              - cell "1" [ref=e571] [cursor=pointer]
+              - cell "2" [ref=e573] [cursor=pointer]
+              - cell "3" [ref=e575] [cursor=pointer]
+              - cell "4" [ref=e577] [cursor=pointer]
+              - cell "5" [ref=e579] [cursor=pointer]
+              - cell "6" [ref=e581] [cursor=pointer]
+            - row [ref=e583]:
+              - cell "7" [ref=e584] [cursor=pointer]
+              - cell "8" [ref=e586] [cursor=pointer]
+              - cell "9" [ref=e588] [cursor=pointer]
+              - cell "10" [ref=e590] [cursor=pointer]
+              - cell "11" [ref=e592] [cursor=pointer]
+              - cell "12" [ref=e594] [cursor=pointer]
+              - cell "13" [ref=e596] [cursor=pointer]
+            - row [ref=e598]:
+              - cell "14" [ref=e599] [cursor=pointer]
+              - cell "15" [ref=e601] [cursor=pointer]
+              - cell "16" [ref=e603] [cursor=pointer]
+              - cell "17" [ref=e605] [cursor=pointer]
+              - cell "18" [ref=e607] [cursor=pointer]
+              - cell "19" [ref=e609] [cursor=pointer]
+              - cell "20" [ref=e611] [cursor=pointer]
+            - row [ref=e613]:
+              - cell "21" [ref=e614] [cursor=pointer]
+              - cell "22" [ref=e616] [cursor=pointer]
+              - cell "23" [ref=e618] [cursor=pointer]
+              - cell "24" [ref=e620] [cursor=pointer]
+              - cell "25" [ref=e622] [cursor=pointer]
+              - cell "26" [ref=e624] [cursor=pointer]
+              - cell "27" [ref=e626] [cursor=pointer]
+            - row [ref=e628]:
+              - cell "28" [ref=e629] [cursor=pointer]
+              - cell "29" [ref=e631] [cursor=pointer]
+              - cell "30" [ref=e633] [cursor=pointer]
+              - cell "31" [ref=e635] [cursor=pointer]
+              - cell "1" [ref=e637] [cursor=pointer]
+              - cell "2" [ref=e639] [cursor=pointer]
+              - cell "3" [ref=e641] [cursor=pointer]
+            - row [ref=e643]:
+              - cell "4" [ref=e644] [cursor=pointer]
+              - cell "5" [ref=e646] [cursor=pointer]
+              - cell "6" [ref=e648] [cursor=pointer]
+              - cell "7" [ref=e650] [cursor=pointer]
+              - cell "8" [ref=e652] [cursor=pointer]
+              - cell "9" [ref=e654] [cursor=pointer]
+              - cell "10" [ref=e656] [cursor=pointer]
+      - generic [ref=e661]:
+        - list [ref=e662]:
+          - listitem [ref=e663]:
+            - generic [ref=e664] [cursor=pointer]: "00"
+          - listitem [ref=e665]:
+            - generic [ref=e666] [cursor=pointer]: "01"
+          - listitem [ref=e667]:
+            - generic [ref=e668] [cursor=pointer]: "02"
+          - listitem [ref=e669]:
+            - generic [ref=e670] [cursor=pointer]: "03"
+          - listitem [ref=e671]:
+            - generic [ref=e672] [cursor=pointer]: "04"
+          - listitem [ref=e673]:
+            - generic [ref=e674] [cursor=pointer]: "05"
+          - listitem [ref=e675]:
+            - generic [ref=e676] [cursor=pointer]: "06"
+          - listitem [ref=e677]:
+            - generic [ref=e678] [cursor=pointer]: "07"
+          - listitem [ref=e679]:
+            - generic [ref=e680] [cursor=pointer]: "08"
+          - listitem [ref=e681]:
+            - generic [ref=e682] [cursor=pointer]: "09"
+          - listitem [ref=e683]:
+            - generic [ref=e684] [cursor=pointer]: "10"
+          - listitem [ref=e685]:
+            - generic [ref=e686] [cursor=pointer]: "11"
+          - listitem [ref=e687]:
+            - generic [ref=e688] [cursor=pointer]: "12"
+          - listitem [ref=e689]:
+            - generic [ref=e690] [cursor=pointer]: "13"
+          - listitem [ref=e691]:
+            - generic [ref=e692] [cursor=pointer]: "14"
+          - listitem [ref=e693]:
+            - generic [ref=e694] [cursor=pointer]: "15"
+          - listitem [ref=e695]:
+            - generic [ref=e696] [cursor=pointer]: "16"
+          - listitem [ref=e697]:
+            - generic [ref=e698] [cursor=pointer]: "17"
+          - listitem [ref=e699]:
+            - generic [ref=e700] [cursor=pointer]: "18"
+          - listitem [ref=e701]:
+            - generic [ref=e702] [cursor=pointer]: "19"
+          - listitem [ref=e703]:
+            - generic [ref=e704] [cursor=pointer]: "20"
+          - listitem [ref=e705]:
+            - generic [ref=e706] [cursor=pointer]: "21"
+          - listitem [ref=e707]:
+            - generic [ref=e708] [cursor=pointer]: "22"
+          - listitem [ref=e709]:
+            - generic [ref=e710] [cursor=pointer]: "23"
+        - list [ref=e711]:
+          - listitem [ref=e712]:
+            - generic [ref=e713] [cursor=pointer]: "00"
+          - listitem [ref=e714]:
+            - generic [ref=e715] [cursor=pointer]: "01"
+          - listitem [ref=e716]:
+            - generic [ref=e717] [cursor=pointer]: "02"
+          - listitem [ref=e718]:
+            - generic [ref=e719] [cursor=pointer]: "03"
+          - listitem [ref=e720]:
+            - generic [ref=e721] [cursor=pointer]: "04"
+          - listitem [ref=e722]:
+            - generic [ref=e723] [cursor=pointer]: "05"
+          - listitem [ref=e724]:
+            - generic [ref=e725] [cursor=pointer]: "06"
+          - listitem [ref=e726]:
+            - generic [ref=e727] [cursor=pointer]: "07"
+          - listitem [ref=e728]:
+            - generic [ref=e729] [cursor=pointer]: "08"
+          - listitem [ref=e730]:
+            - generic [ref=e731] [cursor=pointer]: "09"
+          - listitem [ref=e732]:
+            - generic [ref=e733] [cursor=pointer]: "10"
+          - listitem [ref=e734]:
+            - generic [ref=e735] [cursor=pointer]: "11"
+          - listitem [ref=e736]:
+            - generic [ref=e737] [cursor=pointer]: "12"
+          - listitem [ref=e738]:
+            - generic [ref=e739] [cursor=pointer]: "13"
+          - listitem [ref=e740]:
+            - generic [ref=e741] [cursor=pointer]: "14"
+          - listitem [ref=e742]:
+            - generic [ref=e743] [cursor=pointer]: "15"
+          - listitem [ref=e744]:
+            - generic [ref=e745] [cursor=pointer]: "16"
+          - listitem [ref=e746]:
+            - generic [ref=e747] [cursor=pointer]: "17"
+          - listitem [ref=e748]:
+            - generic [ref=e749] [cursor=pointer]: "18"
+          - listitem [ref=e750]:
+            - generic [ref=e751] [cursor=pointer]: "19"
+          - listitem [ref=e752]:
+            - generic [ref=e753] [cursor=pointer]: "20"
+          - listitem [ref=e754]:
+            - generic [ref=e755] [cursor=pointer]: "21"
+          - listitem [ref=e756]:
+            - generic [ref=e757] [cursor=pointer]: "22"
+          - listitem [ref=e758]:
+            - generic [ref=e759] [cursor=pointer]: "23"
+          - listitem [ref=e760]:
+            - generic [ref=e761] [cursor=pointer]: "24"
+          - listitem [ref=e762]:
+            - generic [ref=e763] [cursor=pointer]: "25"
+          - listitem [ref=e764]:
+            - generic [ref=e765] [cursor=pointer]: "26"
+          - listitem [ref=e766]:
+            - generic [ref=e767] [cursor=pointer]: "27"
+          - listitem [ref=e768]:
+            - generic [ref=e769] [cursor=pointer]: "28"
+          - listitem [ref=e770]:
+            - generic [ref=e771] [cursor=pointer]: "29"
+          - listitem [ref=e772]:
+            - generic [ref=e773] [cursor=pointer]: "30"
+          - listitem [ref=e774]:
+            - generic [ref=e775] [cursor=pointer]: "31"
+          - listitem [ref=e776]:
+            - generic [ref=e777] [cursor=pointer]: "32"
+          - listitem [ref=e778]:
+            - generic [ref=e779] [cursor=pointer]: "33"
+          - listitem [ref=e780]:
+            - generic [ref=e781] [cursor=pointer]: "34"
+          - listitem [ref=e782]:
+            - generic [ref=e783] [cursor=pointer]: "35"
+          - listitem [ref=e784]:
+            - generic [ref=e785] [cursor=pointer]: "36"
+          - listitem [ref=e786]:
+            - generic [ref=e787] [cursor=pointer]: "37"
+          - listitem [ref=e788]:
+            - generic [ref=e789] [cursor=pointer]: "38"
+          - listitem [ref=e790]:
+            - generic [ref=e791] [cursor=pointer]: "39"
+          - listitem [ref=e792]:
+            - generic [ref=e793] [cursor=pointer]: "40"
+          - listitem [ref=e794]:
+            - generic [ref=e795] [cursor=pointer]: "41"
+          - listitem [ref=e796]:
+            - generic [ref=e797] [cursor=pointer]: "42"
+          - listitem [ref=e798]:
+            - generic [ref=e799] [cursor=pointer]: "43"
+          - listitem [ref=e800]:
+            - generic [ref=e801] [cursor=pointer]: "44"
+          - listitem [ref=e802]:
+            - generic [ref=e803] [cursor=pointer]: "45"
+          - listitem [ref=e804]:
+            - generic [ref=e805] [cursor=pointer]: "46"
+          - listitem [ref=e806]:
+            - generic [ref=e807] [cursor=pointer]: "47"
+          - listitem [ref=e808]:
+            - generic [ref=e809] [cursor=pointer]: "48"
+          - listitem [ref=e810]:
+            - generic [ref=e811] [cursor=pointer]: "49"
+          - listitem [ref=e812]:
+            - generic [ref=e813] [cursor=pointer]: "50"
+          - listitem [ref=e814]:
+            - generic [ref=e815] [cursor=pointer]: "51"
+          - listitem [ref=e816]:
+            - generic [ref=e817] [cursor=pointer]: "52"
+          - listitem [ref=e818]:
+            - generic [ref=e819] [cursor=pointer]: "53"
+          - listitem [ref=e820]:
+            - generic [ref=e821] [cursor=pointer]: "54"
+          - listitem [ref=e822]:
+            - generic [ref=e823] [cursor=pointer]: "55"
+          - listitem [ref=e824]:
+            - generic [ref=e825] [cursor=pointer]: "56"
+          - listitem [ref=e826]:
+            - generic [ref=e827] [cursor=pointer]: "57"
+          - listitem [ref=e828]:
+            - generic [ref=e829] [cursor=pointer]: "58"
+          - listitem [ref=e830]:
+            - generic [ref=e831] [cursor=pointer]: "59"
+    - list [ref=e833]:
+      - listitem [ref=e834]:
+        - button "OK" [disabled] [ref=e835]
 ```
 
 # Test source
